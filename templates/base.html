@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        {% block title %}
+        TerraStriders | Adventure Starts Here
+        {% endblock %}
+    </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a class="brand" href="{{ url_for('home') }}">
+        <span class="brand-mark">T</span>
+        <span>TERRA<span class="brand-accent">STRIDERS</span></span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('destinations') }}">Explore Trips</a>
+        <a href="{{ url_for('book') }}">Contact / Enquire</a>
+    </nav>
+
+    <a class="button button-small"
+       href="{{ url_for('book') }}">
+        Plan Your Trip ↗
+    </a>
+
+</header>
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        <div class="flash-wrap">
+            {% for category, message in messages %}
+                <div class="flash {{ category }}">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+{% endwith %}
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer class="footer">
+
+    <div>
+        <a class="brand footer-brand" href="{{ url_for('home') }}">
+            <span class="brand-mark">T</span>
+            <span>TERRA<span class="brand-accent">STRIDERS</span></span>
+        </a>
+
+        <p>Find your trail. Find your story.</p>
+    </div>
+
+    <div>
+        <h4>Explore</h4>
+        <a href="{{ url_for('destinations') }}">All destinations</a>
+        <a href="{{ url_for('book') }}">Booking enquiries</a>
+    </div>
+
+    <div>
+        <h4>Departures</h4>
+        <p>Mumbai, Maharashtra</p>
+        <p>Pune, Maharashtra</p>
+    </div>
+
+    <div>
+        <h4>Contact</h4>
+        <p>Contact details coming soon.</p>
+        <a href="{{ url_for('admin_login') }}">Admin</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 TerraStriders. All rights reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

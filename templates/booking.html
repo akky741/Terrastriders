@@ -1,0 +1,63 @@
+
+{% extends "base.html" %}
+{% block title %}Trip Enquiry | TerraStriders{% endblock %}
+
+{% block content %}
+<section class="form-page section">
+    <div class="form-intro">
+        <span class="eyebrow">LET'S PLAN YOUR NEXT ESCAPE</span>
+        <h1>Start your <span>adventure.</span></h1>
+        <p>Share your trip preferences. Our team can contact you to discuss availability and final details.</p>
+    </div>
+
+    <form class="enquiry-form" method="post" action="{{ url_for('book') }}">
+        <div class="form-grid">
+            <div class="field">
+                <label for="name">Full name *</label>
+                <input id="name" name="name" required maxlength="100" placeholder="Your name">
+            </div>
+            <div class="field">
+                <label for="phone">Mobile number *</label>
+                <input id="phone" name="phone" required maxlength="20" placeholder="Your phone number">
+            </div>
+            <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" type="email" name="email" maxlength="150" placeholder="you@example.com">
+            </div>
+            <div class="field">
+                <label for="destination">Choose destination *</label>
+                <select id="destination" name="destination" required>
+                    <option value="">Select a trip</option>
+                    {% for item in destinations %}
+                    <option value="{{ item.slug }}" {% if selected == item.slug %}selected{% endif %}>
+                        {{ item.name }} — ₹{{ "{:,}".format(item.price) }}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="field">
+                <label for="departure">Departure city *</label>
+                <select id="departure" name="departure" required>
+                    <option value="">Select departure</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Pune">Pune</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="travel_date">Preferred travel date</label>
+                <input id="travel_date" type="date" name="travel_date">
+            </div>
+            <div class="field">
+                <label for="guests">Number of travellers *</label>
+                <input id="guests" type="number" name="guests" min="1" max="30" value="1" required>
+            </div>
+            <div class="field field-wide">
+                <label for="message">Anything else we should know?</label>
+                <textarea id="message" name="message" rows="4" maxlength="1000" placeholder="Tell us about your group or questions..."></textarea>
+            </div>
+        </div>
+        <button class="button" type="submit">Submit trip enquiry ↗</button>
+        <p class="form-note">Submitting this form sends an enquiry, not a confirmed booking or payment.</p>
+    </form>
+</section>
+{% endblock %}

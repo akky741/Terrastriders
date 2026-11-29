@@ -1,0 +1,54 @@
+
+{% extends "base.html" %}
+{% block title %}{{ destination.name }} | TrekStriders{% endblock %}
+
+{% block content %}
+<section class="detail-hero" style="background-image: url('{{ destination.image }}')">
+    <div class="detail-overlay"></div>
+    <div class="detail-hero-content">
+        <span class="eyebrow">{{ destination.state }} · {{ destination.category }}</span>
+        <h1>{{ destination.name }}</h1>
+        <p>{{ destination.summary }}</p>
+        <a class="button" href="{{ url_for('book', destination=destination.slug) }}">Enquire about this trip ↗</a>
+    </div>
+</section>
+
+<section class="detail-layout section">
+    <article class="detail-main">
+        <span class="eyebrow">ABOUT THE EXPERIENCE</span>
+        <h2>Discover {{ destination.name }}</h2>
+        <p>{{ destination.description }}</p>
+
+        <div class="detail-facts">
+            <div><small>Duration</small><strong>{{ destination.duration }}</strong></div>
+            <div><small>Difficulty</small><strong>{{ destination.difficulty }}</strong></div>
+            <div><small>Departure</small><strong>Mumbai / Pune</strong></div>
+        </div>
+
+        <h2>Sample itinerary</h2>
+        <p class="muted">This is an indicative outline. Exact timings, route, inclusions and meeting points will be confirmed for each departure.</p>
+        <ol class="itinerary">
+            {% for step in destination.itinerary %}
+                <li>{{ step }}</li>
+            {% endfor %}
+        </ol>
+
+        <h2>History and local context</h2>
+        <p>{{ destination.history }}</p>
+        <p class="muted">Historical notes on this page are preliminary editorial copy and should be checked against reliable heritage and local sources before publication.</p>
+    </article>
+
+    <aside class="booking-card">
+        <span class="eyebrow">TRIP ENQUIRY</span>
+        <small>Indicative starting price</small>
+        <div class="price">₹{{ "{:,}".format(destination.price) }} <small>/ person</small></div>
+        <p>Final price depends on departure date, transport, inclusions and group arrangements.</p>
+        <a class="button button-full" href="{{ url_for('book', destination=destination.slug) }}">Enquire now ↗</a>
+        <ul class="included-list">
+            <li>✓ Mumbai / Pune departure options</li>
+            <li>✓ Trip details confirmed before booking</li>
+            <li>✓ Group enquiry support</li>
+        </ul>
+    </aside>
+</section>
+{% endblock %}

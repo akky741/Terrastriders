@@ -1,0 +1,369 @@
+
+{% extends "base.html" %}
+{% block title %}Admin Dashboard | TerraStriders{% endblock %}
+
+{% block content %}
+<div class="admin-dashboard">
+
+    {% if not logged_in %}
+
+    <div class="admin-login-card">
+        <div class="admin-logo">TS</div>
+        <span class="admin-eyebrow">TERRASTRIDERS MANAGEMENT</span>
+        <h1>Welcome back</h1>
+        <p>Sign in to manage your travel business.</p>
+
+        <form method="POST">
+            <label for="password">Admin password</label>
+            <input
+                type="password"
+                name="password"
+                id="password"
+                placeholder="Enter admin password"
+                required
+            >
+            <button type="submit" class="admin-primary-btn">
+                Sign in
+            </button>
+        </form>
+    </div>
+
+    {% else %}
+
+    <header class="admin-header">
+        <div>
+            <span class="admin-eyebrow">TERRASTRIDERS MANAGEMENT</span>
+            <h1>Dashboard</h1>
+            <p>Manage your bookings and business activity.</p>
+        </div>
+
+        <a href="{{ url_for('admin_logout') }}" class="admin-logout">
+            Log out
+        </a>
+    </header>
+
+    <!-- Statistics -->
+    <section class="admin-stats">
+        <article class="stat-card">
+            <span class="stat-icon">📩</span>
+            <span class="stat-label">Total enquiries</span>
+            <strong id="totalCount">0</strong>
+        </article>
+
+        <article class="stat-card">
+            <span class="stat-icon">📅</span>
+            <span class="stat-label">Today</span>
+            <strong id="todayCount">0</strong>
+        </article>
+
+        <article class="stat-card">
+            <span class="stat-icon">📊</span>
+            <span class="stat-label">This week</span>
+            <strong id="weekCount">0</strong>
+        </article>
+
+        <article class="stat-card">
+            <span class="stat-icon">🗓️</span>
+            <span class="stat-label">This month</span>
+            <strong id="monthCount">0</strong>
+        </article>
+    </section>
+
+    <!-- Management navigation -->
+    <section class="admin-modules">
+        <a href="{{ url_for('admin_dashboard') }}" class="module-card">
+            <span>📩</span>
+            <div>
+                <strong>Booking enquiries</strong>
+                <small>View customer enquiries</small>
+            </div>
+        </a>
+
+        <a href="{{ url_for('destinations') }}" class="module-card">
+            <span>🏔️</span>
+            <div>
+                <strong>Destinations</strong>
+                <small>View published destinations</small>
+            </div>
+        </a>
+    </section>
+
+    <!-- Enquiry management -->
+    <section class="admin-panel">
+
+        <div class="admin-panel-heading">
+            <div>
+                <span class="admin-eyebrow">CUSTOMER MANAGEMENT</span>
+                <h2>Booking enquiries</h2>
+            </div>
+
+            <button class="admin-export-btn" onclick="exportCSV()">
+                ↓ Export CSV
+            </button>
+        </div>
+
+        <div class="admin-filters">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search customer, phone or destination..."
+                oninput="filterEnquiries()"
+            >
+
+            <select id="periodFilter" onchange="filterEnquiries()">
+                <option value="all">All enquiries</option>
+                <option value="today">Today</option>
+                <option value="week">This week</option>
+                <option value="month">This month</option>
+            </select>
+        </div>
+
+        <div class="admin-table-container">
+            <table class="admin-table" id="enquiryTable">
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Contact</th>
+                        <th>Destination</th>
+                        <th>Departure</th>
+                        <th>Travel date</th>
+                        <th>Group</th>
+                        <th>Received</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for item in enquiries %}
+                    <tr
+                        class="enquiry-row"
+                        data-search="{{ (item.name ~ ' ' ~ item.phone ~ ' ' ~ item.destination)|lower }}"
+                        data-date="{{ item.created_at }}"
+                    >
+                        <td>
+                            <strong>{{ item.name }}</strong>
+                        </td>
+
+                        <td>
+                            <a href="tel:{{ item.phone }}">
+                                {{ item.phone }}
+                            </a>
+                            {% if item.email %}
+                            <small>{{ item.email }}</small>
+                            {% endif %}
+                        </td>
+
+                        <td>{{ item.destination }}</td>
+                        <td>{{ item.departure }}</td>
+
+                        <td>{{ item.travel_date or "Flexible" }}</td>
+
+                        <td>{{ item.guests }} travellers</td>
+
+                        <td>{{ item.created_at }}</td>
+
+                        <td>
+                            <button
+                                type="button"
+                                class="details-btn"
+                                onclick="showDetails(this)"
+                                data-name="{{ item.name|e }}"
+                                data-phone="{{ item.phone|e }}"
+                                data-email="{{ (item.email or '')|e }}"
+                                data-destination="{{ item.destination|e }}"
+                                data-departure="{{ item.departure|e }}"
+                                data-date="{{ (item.travel_date or 'Flexible')|e }}"
+                                data-guests="{{ item.guests }}"
+                                data-message="{{ (item.message or 'No message')|e }}"
+                            >
+                                View
+                            </button>
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="8" class="empty-state">
+                            No booking enquiries received yet.
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <p class="admin-result-count" id="resultCount"></p>
+    </section>
+
+    <!-- Details popup -->
+    <div class="admin-modal" id="detailsModal">
+        <div class="admin-modal-content">
+            <button class="modal-close" onclick="closeDetails()">×</button>
+            <span class="admin-eyebrow">BOOKING DETAILS</span>
+            <h2 id="detailName"></h2>
+            <div id="detailContent"></div>
+        </div>
+    </div>
+
+    {% endif %}
+</div>
+
+{% if logged_in %}
+<script>
+const rows = Array.from(document.querySelectorAll(".enquiry-row"));
+
+function parseDate(value) {
+    if (!value) return null;
+    const parsed = new Date(value);
+    return Number.isNaN(parsed.getTime()) ? null : parsed;
+}
+
+function filterEnquiries() {
+    const search = document.getElementById("searchInput").value.toLowerCase();
+    const period = document.getElementById("periodFilter").value;
+
+    const now = new Date();
+    const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    const weekStart = new Date(todayStart);
+    const day = (weekStart.getDay() + 6) % 7;
+    weekStart.setDate(weekStart.getDate() - day);
+
+    const monthStart = new Date(now.getFullYear(), now.getMonth(), 1);
+
+    let visible = 0;
+
+    rows.forEach(row => {
+        const text = row.dataset.search || "";
+        const date = parseDate(row.dataset.date);
+
+        let matchesPeriod = true;
+
+        if (period === "today") {
+            matchesPeriod = date && date >= todayStart && date <= now;
+        } else if (period === "week") {
+            matchesPeriod = date && date >= weekStart && date <= now;
+        } else if (period === "month") {
+            matchesPeriod = date && date >= monthStart && date <= now;
+        }
+
+        const matchesSearch = text.includes(search);
+        const show = matchesPeriod && matchesSearch;
+
+        row.style.display = show ? "" : "none";
+
+        if (show) visible++;
+    });
+
+    document.getElementById("resultCount").textContent =
+        "Showing " + visible + " enquiries";
+
+    return visible;
+}
+
+function updateStats() {
+    const now = new Date();
+    const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    const weekStart = new Date(todayStart);
+    const day = (weekStart.getDay() + 6) % 7;
+    weekStart.setDate(weekStart.getDate() - day);
+
+    const monthStart = new Date(now.getFullYear(), now.getMonth(), 1);
+
+    let today = 0, week = 0, month = 0;
+
+    rows.forEach(row => {
+        const date = parseDate(row.dataset.date);
+        if (!date) return;
+
+        if (date >= todayStart && date <= now) today++;
+        if (date >= weekStart && date <= now) week++;
+        if (date >= monthStart && date <= now) month++;
+    });
+
+    document.getElementById("totalCount").textContent = rows.length;
+    document.getElementById("todayCount").textContent = today;
+    document.getElementById("weekCount").textContent = week;
+    document.getElementById("monthCount").textContent = month;
+}
+
+function showDetails(button) {
+    const fields = [
+        ["Phone", button.dataset.phone],
+        ["Email", button.dataset.email || "Not provided"],
+        ["Destination", button.dataset.destination],
+        ["Departure", button.dataset.departure],
+        ["Travel date", button.dataset.date],
+        ["Group size", button.dataset.guests],
+        ["Message", button.dataset.message]
+    ];
+
+    document.getElementById("detailName").textContent =
+        button.dataset.name;
+
+    const content = document.getElementById("detailContent");
+    content.replaceChildren();
+
+    fields.forEach(([label, value]) => {
+        const block = document.createElement("div");
+        block.className = "detail-field";
+
+        const heading = document.createElement("strong");
+        heading.textContent = label;
+
+        const paragraph = document.createElement("p");
+        paragraph.textContent = value;
+
+        block.append(heading, paragraph);
+        content.append(block);
+    });
+
+    document.getElementById("detailsModal").classList.add("active");
+}
+
+function closeDetails() {
+    document.getElementById("detailsModal").classList.remove("active");
+}
+
+function exportCSV() {
+    const visibleRows = rows.filter(row => row.style.display !== "none");
+    const data = [
+        ["Customer", "Phone", "Destination", "Departure", "Travel date", "Group", "Received"],
+        ...visibleRows.map(row => {
+            const cells = row.querySelectorAll("td");
+            return [
+                cells[0].innerText,
+                cells[1].innerText,
+                cells[2].innerText,
+                cells[3].innerText,
+                cells[4].innerText,
+                cells[5].innerText,
+                cells[6].innerText
+            ];
+        })
+    ];
+
+    const csv = data.map(line =>
+        line.map(value =>
+            '"' + String(value).replace(/"/g, '""') + '"'
+        ).join(",")
+    ).join("\n");
+
+    const blob = new Blob(["\uFEFF" + csv], {
+        type: "text/csv;charset=utf-8;"
+    });
+
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "terrastriders-enquiries.csv";
+    link.click();
+    URL.revokeObjectURL(url);
+}
+
+updateStats();
+filterEnquiries();
+</script>
+{% endif %}
+
+{% endblock %}
