@@ -49,15 +49,3 @@ Verify trek route details, local permissions, safety/access conditions, prices, 
 ### Important: persistent hosting storage
 
 The app stores content in SQLite and uploaded media under `DATA_DIR`. On a hosting platform, configure a persistent disk/volume and set the environment variable `DATA_DIR` to its mounted directory (for example `/var/data`). Without a persistent disk, some hosts erase local files and SQLite databases during redeploys/restarts. Keep backups of the `content.db`, `enquiries.db`, `bookings.db`, and `uploads` folder.
-
-### WhatsApp OTP for admin
-
-WhatsApp OTP is supported through Twilio Verify. Set these hosting environment variables to enable the OTP step:
-- `TWILIO_ACCOUNT_SID`
-- `TWILIO_AUTH_TOKEN`
-- `TWILIO_VERIFY_SERVICE_SID`
-- `ADMIN_OTP_PHONE` (default `+917304681901`)
-
-Your Twilio Verify service must be configured and approved for WhatsApp delivery. Until these credentials are configured, the app falls back to password-only admin login and displays a warning. Never put these secrets in source code or commit them to GitHub.
-
-Before public deployment, also set strong unique values for `ADMIN_PASSWORD` and `FLASK_SECRET_KEY`.
