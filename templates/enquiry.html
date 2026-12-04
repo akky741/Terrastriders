@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block title %}Get me a quote | {{ business_name }}{% endblock %}{% block content %}
+<section class="page-hero"><div class="container"><span class="eyebrow">LET'S PLAN YOUR NEXT ESCAPE</span><h1>Get me a quote</h1><p>Share a few details and our team will help plan your journey.</p></div></section>
+<section class="section-pad"><div class="container"><form method="post" action="{{ url_for('enquire') }}" class="form-card quote-form">
+<div class="row g-3">
+<div class="col-12"><label class="form-label">Full name *</label><input class="form-control" name="name" autocomplete="name" required></div>
+<div class="col-md-6"><label class="form-label">Country code</label><select class="form-select" name="country_code"><option value="+91" selected>India (+91)</option><option value="+1">USA / Canada (+1)</option><option value="+44">UK (+44)</option><option value="+971">UAE (+971)</option></select></div>
+<div class="col-md-6"><label class="form-label">Phone number *</label><input class="form-control" name="phone" type="tel" inputmode="numeric" minlength="10" placeholder="10-digit mobile number" required></div>
+<div class="col-12"><label class="form-label">Email</label><input class="form-control" name="email" type="email" autocomplete="email"></div>
+<div class="col-12"><label class="form-label">Preferred travel date *</label><input class="form-control" name="travel_date" type="date" min="{{ now_date }}" required></div>
+<div class="col-12"><label class="form-label">Additional comments / message</label><textarea class="form-control" name="message" rows="5" placeholder="Tell us which trek, trip or camping experience interests you."></textarea></div>
+<div class="col-12"><button class="btn btn-brand btn-lg">Submit enquiry ↗</button></div>
+</div></form></div></section>{% endblock %}
