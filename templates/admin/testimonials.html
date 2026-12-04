@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block content %}<section class="section-pad"><div class="container">
+<div class="admin-top"><div><span class="eyebrow">SOCIAL PROOF</span><h1>Testimonials</h1></div><a class="btn btn-outline-dark" href="{{ url_for('admin_dashboard') }}">← Dashboard</a></div>
+<div class="admin-box"><h2>Add / edit testimonial</h2><form method="post" action="{{ url_for('admin_testimonial_save') }}" class="row g-3">
+<input type="hidden" name="id" id="review-id">
+<div class="col-md-6"><label class="form-label">Customer name *</label><input class="form-control" name="customer_name" id="review-customer_name" required></div>
+<div class="col-md-6"><label class="form-label">Designation</label><input class="form-control" name="designation" id="review-designation" value="Traveller"></div>
+<div class="col-12"><label class="form-label">Review *</label><textarea class="form-control" name="review" id="review-review" rows="4" required></textarea></div>
+<div class="col-md-6"><label class="form-label">Profile photo URL</label><input class="form-control" name="photo_url" id="review-photo_url" type="url"></div>
+<div class="col-md-3"><label class="form-label">Rating</label><select class="form-select" name="rating" id="review-rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></div>
+<div class="col-md-3 form-check mt-5"><input class="form-check-input" type="checkbox" name="active" id="review-active" checked><label class="form-check-label">Published</label></div>
+<div class="col-12"><button class="btn btn-brand">Save testimonial</button><button class="btn btn-outline-secondary" type="reset" onclick="document.getElementById('review-id').value=''">Clear</button></div></form></div>
+<div class="admin-box"><h2>Saved testimonials</h2>{% for r in rows %}<div class="admin-list-row"><span><b>{{ r.customer_name }}</b><small>{{ r.designation }} · {{ r.rating }}/5 · {{ 'Published' if r.active else 'Hidden' }}</small><small>{{ r.review }}</small></span>
+<button class="btn btn-sm btn-outline-dark" onclick='editReview({{ {"id":r.id,"customer_name":r.customer_name,"designation":r.designation,"review":r.review,"photo_url":r.photo_url,"rating":r.rating,"active":r.active}|tojson }})'>Edit</button>
+<form method="post" action="{{ url_for('admin_testimonial_delete',item_id=r.id) }}" onsubmit="return confirm('Delete testimonial?')"><button class="btn btn-sm btn-outline-danger">Delete</button></form></div>{% else %}<p>No testimonials saved yet.</p>{% endfor %}</div></div></section>
+<script>function editReview(x){for(const [k,v] of Object.entries(x)){const el=document.getElementById('review-'+k);if(el){if(el.type==='checkbox')el.checked=!!v;else el.value=v??''}}window.scrollTo({top:0,behavior:'smooth'})}</script>{% endblock %}

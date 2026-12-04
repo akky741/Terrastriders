@@ -1,0 +1,51 @@
+{% extends "base.html" %}{% block content %}<section class="section-pad"><div class="container">
+<div class="admin-top"><div><span class="eyebrow">CONTENT MANAGEMENT</span><h1>Treks, trips & destinations</h1><p class="muted">Organize your catalogue by Indian state and district. Changes are saved in the content database.</p></div><a class="btn btn-outline-dark" href="{{ url_for('admin_dashboard') }}">← Dashboard</a></div>
+<div class="admin-box"><h2>Add / edit listing</h2>
+<form method="post" action="{{ url_for('admin_destination_save') }}" class="row g-3" id="destinationForm">
+<input type="hidden" name="id" id="dest-id">
+<div class="col-md-4"><label class="form-label">Name *</label><input class="form-control" name="name" id="dest-name" required></div>
+<div class="col-md-4"><label class="form-label">State *</label><input class="form-control" name="state" id="dest-state" list="indianStates" required placeholder="e.g. Maharashtra"><datalist id="indianStates"><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option></datalist></div>
+<div class="col-md-4"><label class="form-label">District</label><input class="form-control" name="district" id="dest-district" placeholder="e.g. Ahmednagar"></div>
+<div class="col-md-4"><label class="form-label">Type</label><select class="form-select" name="category" id="dest-category"><option>Destination</option><option>Weekend Trek</option><option>Weekend Trip</option><option>Camping</option><option>Campaign</option></select></div>
+<div class="col-md-4"><label class="form-label">URL slug</label><input class="form-control" name="slug" id="dest-slug"></div>
+<div class="col-md-4"><label class="form-label">Price ₹ / person</label><input class="form-control" type="number" step="1" name="price" id="dest-price"></div>
+<div class="col-md-4"><label class="form-label">Duration</label><input class="form-control" name="duration" id="dest-duration"></div>
+<div class="col-md-4"><label class="form-label">Difficulty</label><input class="form-control" name="difficulty" id="dest-difficulty"></div>
+<div class="col-md-4"><label class="form-label">Cover image URL (optional)</label><input class="form-control" name="image_url" id="dest-image_url"></div>
+<div class="col-12"><label class="form-label">Short description</label><textarea class="form-control" name="short_description" id="dest-short_description" rows="2"></textarea></div>
+<div class="col-12"><label class="form-label">Destination history</label><div class="rich-toolbar"><button type="button" onclick="formatField('dest-history','<strong>','</strong>')"><b>B</b></button><button type="button" onclick="formatField('dest-history','<span style=&quot;font-size:1.25em&quot;>','</span>')">A+</button><button type="button" onclick="formatField('dest-history','<span style=&quot;font-size:.85em&quot;>','</span>')">A−</button></div><textarea class="form-control rich-field" name="history" id="dest-history" rows="4"></textarea></div>
+<div class="col-12"><label class="form-label">Day-by-day itinerary</label><div class="rich-toolbar"><button type="button" onclick="formatField('dest-itinerary','<strong>','</strong>')"><b>B</b></button><button type="button" onclick="formatField('dest-itinerary','<span style=&quot;font-size:1.25em&quot;>','</span>')">A+</button><button type="button" onclick="formatField('dest-itinerary','<span style=&quot;font-size:.85em&quot;>','</span>')">A−</button></div><textarea class="form-control rich-field" name="itinerary" id="dest-itinerary" rows="6"></textarea></div>
+<div class="col-md-6"><label class="form-label">Inclusions</label><div class="rich-toolbar"><button type="button" onclick="formatField('dest-inclusions','<strong>','</strong>')"><b>B</b></button><button type="button" onclick="formatField('dest-inclusions','<span style=&quot;font-size:1.25em&quot;>','</span>')">A+</button><button type="button" onclick="formatField('dest-inclusions','<span style=&quot;font-size:.85em&quot;>','</span>')">A−</button></div><textarea class="form-control rich-field" name="inclusions" id="dest-inclusions" rows="4"></textarea></div>
+<div class="col-md-6"><label class="form-label">Exclusions</label><div class="rich-toolbar"><button type="button" onclick="formatField('dest-exclusions','<strong>','</strong>')"><b>B</b></button><button type="button" onclick="formatField('dest-exclusions','<span style=&quot;font-size:1.25em&quot;>','</span>')">A+</button><button type="button" onclick="formatField('dest-exclusions','<span style=&quot;font-size:.85em&quot;>','</span>')">A−</button></div><textarea class="form-control rich-field" name="exclusions" id="dest-exclusions" rows="4"></textarea></div>
+<div class="col-12 form-check ms-2"><input class="form-check-input" type="checkbox" name="active" id="dest-active" checked><label class="form-check-label">Published on website</label></div>
+<div class="col-12"><button class="btn btn-brand">Save listing</button> <button type="reset" class="btn btn-outline-secondary" onclick="document.getElementById('dest-id').value=''">Clear form</button></div>
+</form></div>
+<div class="admin-box"><h2>Existing listings</h2>
+{% for x in items %}
+<div class="admin-list-row admin-list-complex"><span><b>{{ x.name }}</b><small>{{ x.state }}{% if x.district %} · {{ x.district }}{% endif %} · {{ x.category }} · {{ 'Published' if x.active else 'Hidden' }}</small></span>
+<button class="btn btn-sm btn-outline-dark" type="button" onclick='editDestination({{ {"id":x.id,"name":x.name,"state":x.state,"district":x.district or "","category":x.category,"slug":x.slug,"price":x.price,"duration":x.duration,"difficulty":x.difficulty,"image_url":x.image_url,"short_description":x.short_description,"history":x.history,"itinerary":x.itinerary,"inclusions":x.inclusions,"exclusions":x.exclusions,"active":x.active}|tojson }})'>Edit</button>
+<form method="post" action="{{ url_for('admin_destination_delete',item_id=x.id) }}" onsubmit="return confirm('Delete this listing and its database record?')"><button class="btn btn-sm btn-outline-danger">Delete</button></form>
+</div>
+<div class="photo-manager">
+<form method="post" enctype="multipart/form-data" action="{{ url_for('admin_destination_photos',item_id=x.id) }}" class="photo-upload-form">
+<label class="form-label">Photos for {{ x.name }} (upload up to 20 at once; we recommend at least 5)</label>
+<input class="form-control" type="file" name="photos" accept=".jpg,.jpeg,.png,.webp" multiple>
+<button class="btn btn-sm btn-outline-dark mt-2">Upload photos</button>
+</form>
+<div class="photo-thumbs">{% for ph in photos_by_destination.get(x.id,[]) %}
+<div><img src="{{ url_for('uploaded_media',filename=ph.filename) }}" alt="{{ x.name }} photo"><form method="post" action="{{ url_for('admin_photo_delete',photo_id=ph.id) }}" onsubmit="return confirm('Delete photo?')"><button class="btn btn-sm btn-outline-danger">Remove</button></form></div>
+{% else %}<small class="muted">No uploaded gallery photos yet.</small>{% endfor %}</div>
+</div>
+{% else %}<p>No listings yet.</p>{% endfor %}
+</div></div></section>
+<script>
+function formatField(id,before,after){const el=document.getElementById(id);const a=el.selectionStart,b=el.selectionEnd;const selected=el.value.slice(a,b)||'Text';el.setRangeText(before+selected+after,a,b,'select');el.focus();}
+function editDestination(x){
+ const ids={short_description:'dest-short_description',image_url:'dest-image_url'};
+ for(const [k,v] of Object.entries(x)){
+   const el=document.getElementById(ids[k]||('dest-'+k));
+   if(el){if(el.type==='checkbox')el.checked=!!v;else el.value=v??'';}
+ }
+ document.getElementById('destinationForm').scrollIntoView({behavior:'smooth'});
+}
+</script>{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% block content %}
+<section class="section-pad"><div class="container">
+<div class="admin-top"><div><span class="eyebrow">BRAND CONTROL</span><h1>Website settings</h1></div><a class="btn btn-outline-dark" href="{{ url_for('admin_dashboard') }}">← Dashboard</a></div>
+<form method="post" enctype="multipart/form-data" class="form-card settings-form">
+<h2>Brand identity</h2>
+<label class="form-label">Website / brand name</label><input class="form-control mb-3" name="business_name" value="{{ business_name }}" required>
+<label class="form-label">Upload logo (PNG, JPG, WEBP or SVG)</label><input class="form-control mb-2" type="file" name="logo" accept=".png,.jpg,.jpeg,.webp,.svg">
+{% if logo_path %}<div class="logo-preview"><img src="{{ url_for('uploaded_media',filename=logo_path) }}" alt="Current logo"><span>Current logo</span></div>{% endif %}
+<hr><h2>Company contact information</h2>
+<label class="form-label">WhatsApp number (country code + number)</label><input class="form-control mb-3" name="business_phone" value="{{ business_phone }}" required>
+<label class="form-label">Business email</label><input class="form-control mb-3" type="email" name="business_email" value="{{ business_email }}">
+<label class="form-label">Company address</label><textarea class="form-control mb-3" rows="3" name="business_address">{{ business_address }}</textarea>
+<hr><h2>Social media</h2>
+<label class="form-label">Instagram profile URL</label><input class="form-control mb-3" type="url" name="instagram_url" value="{{ instagram_url }}" placeholder="https://instagram.com/yourbrand">
+<label class="form-label">Facebook page URL</label><input class="form-control mb-3" type="url" name="facebook_url" value="{{ facebook_url }}" placeholder="https://facebook.com/yourbrand">
+<hr><h2>Homepage content</h2>
+<label class="form-label">Hero eyebrow</label><input class="form-control mb-3" name="hero_eyebrow" value="{{ hero_eyebrow }}">
+<label class="form-label">Hero main heading</label><input class="form-control mb-3" name="hero_heading" value="{{ hero_heading }}">
+<label class="form-label">Hero emphasized heading</label><input class="form-control mb-3" name="hero_emphasis" value="{{ hero_emphasis }}">
+<label class="form-label">Hero description</label><textarea class="form-control mb-3" rows="2" name="hero_description">{{ hero_description }}</textarea>
+<label class="form-label">Why section heading</label><input class="form-control mb-3" name="why_heading" value="{{ why_heading }}">
+<label class="form-label">Why section emphasized heading</label><input class="form-control mb-3" name="why_emphasis" value="{{ why_emphasis }}">
+<label class="form-label">Why section description</label><textarea class="form-control mb-3" rows="3" name="why_description">{{ why_description }}</textarea>
+<label class="form-label">Footer description</label><textarea class="form-control mb-3" rows="2" name="footer_description">{{ footer_description }}</textarea>
+<hr><h2>Payments</h2>
+<label class="form-label">UPI ID / VPA</label><input class="form-control mb-3" name="upi_id" value="{{ upi_id }}" placeholder="yourname@bank">
+<label class="form-label">UPI payee name</label><input class="form-control mb-3" name="upi_name" value="{{ upi_name }}">
+<div class="alert alert-warning">UPI intent opens a payment app but does not verify payment. Verify transfers manually or integrate a payment gateway with webhooks before confirming bookings.</div>
+<button class="btn btn-brand">Save all settings</button>
+</form></div></section>{% endblock %}
