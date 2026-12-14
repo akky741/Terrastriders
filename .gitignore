@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+# Keep customer records and uploaded media out of public source control.
+data/*.db
+data/uploads/*
+!data/uploads/.gitkeep
