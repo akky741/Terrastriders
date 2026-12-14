@@ -1,0 +1,56 @@
+/* TerraStriders responsive layout safeguards — all public and admin pages */
+html { width:100%; max-width:100%; overflow-x:clip; -webkit-text-size-adjust:100%; }
+body { width:100%; max-width:100%; min-width:0; overflow-x:clip; }
+*, *::before, *::after { box-sizing:border-box; }
+img, picture, video, canvas, svg, iframe { max-width:100%; }
+img, video { height:auto; }
+.container, .container-fluid, main, section, header, footer, nav, .row, [class*="col-"] { min-width:0; }
+p, h1, h2, h3, h4, h5, h6, a, button, label, td, th, .card, .form-control, .form-select { overflow-wrap:anywhere; }
+input, select, textarea, button { max-width:100%; }
+table { max-width:100%; }
+.table-responsive { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+pre, code { max-width:100%; white-space:pre-wrap; overflow-wrap:anywhere; }
+iframe { width:100%; }
+.site-logo-image { max-width:min(100%, 190px); height:auto; object-fit:contain; }
+.site-nav > .container { width:100%; }
+.hero, .page-hero, .detail-hero { max-width:100%; }
+.hero h1, .page-hero h1, .detail-hero h1 { font-size:clamp(2rem, 7vw, 5rem); overflow-wrap:break-word; }
+button, .btn, .enquiry-nav-button { white-space:normal; }
+input, select, textarea { font-size:16px; }
+@media (max-width: 991.98px) {
+ .detail-layout, .why-grid, .feature-grid, .footer-grid, .admin-grid, .dashboard-grid, .booking-layout { grid-template-columns:minmax(0,1fr) !important; gap:clamp(18px,4vw,30px) !important; }
+ .detail-layout { display:grid; } .booking-aside { position:static !important; top:auto !important; }
+ .section-pad { padding-top:clamp(42px,8vw,72px); padding-bottom:clamp(42px,8vw,72px); }
+ .plan-box { padding:clamp(22px,5vw,40px); gap:24px; flex-wrap:wrap; }
+ .site-nav > .container { flex-wrap:wrap; }
+}
+@media (max-width: 767.98px) {
+ .container, .container-fluid { padding-left:16px; padding-right:16px; }
+ .hero { min-height:560px; } .hero-content { padding-top:60px; padding-bottom:65px; }
+ .hero h1 { font-size:clamp(2.25rem,11vw,3.7rem); line-height:1.02; }
+ .hero-content > p { font-size:15px; } .hero-pills { gap:12px; margin-top:34px; }
+ .section-heading { align-items:flex-start; flex-direction:column; gap:12px; }
+ .section-heading h2, .why-grid h2, .plan-box h2 { font-size:clamp(1.8rem,8vw,2.7rem); }
+ .feature-grid { display:grid; grid-template-columns:minmax(0,1fr) !important; }
+ .feature-card { min-height:280px; } .trip-image { height:190px; }
+ .detail-layout { grid-template-columns:minmax(0,1fr) !important; gap:24px; }
+ .detail-layout article h2 { font-size:22px; } .detail-content-section .content-block { font-size:15px !important; }
+ .booking-aside, .contact-card, .form-card, .admin-box { padding:18px; }
+ .plan-box { align-items:flex-start; } .plan-stamp { width:120px; height:120px; font-size:18px; }
+ .footer-grid { display:grid; grid-template-columns:minmax(0,1fr) !important; gap:25px; }
+ .footer-bottom .container { flex-direction:column; gap:8px; }
+ .site-nav .navbar-brand { max-width:calc(100% - 150px); } .site-nav .navbar-toggler { flex:0 0 auto; }
+ .enquiry-nav-button { min-height:38px; padding:8px 12px; font-size:13px; }
+ .terra-call-button { right:12px; bottom:12px; } .table { font-size:13px; }
+}
+@media (max-width: 420px) {
+ .container, .container-fluid { padding-left:12px; padding-right:12px; }
+ .site-nav .site-logo-image { max-width:125px; } .brand-lockup small { letter-spacing:1px; font-size:7px; }
+ .hero { min-height:520px; } .hero-actions { align-items:stretch; flex-direction:column; }
+ .hero-actions > * { width:100%; text-align:center; }
+ .plan-stamp { width:96px; height:96px; font-size:15px; }
+ .form-card, .booking-form, .booking-summary, .enquiry-glass-card { border-radius:16px !important; }
+ .navbar-collapse { width:100%; }
+}
+.admin-page .table-responsive { display:block; width:100%; overflow-x:auto; }
+.admin-page .form-control, .admin-page .form-select { min-width:0; width:100%; }
