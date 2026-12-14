@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Admin Login | TerraStriders{% endblock %}{% block content %}
+<section class="section-pad"><div class="form-shell"><form method="post" action="{{ url_for('admin_login_post') }}" class="form-card"><input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<span class="eyebrow">PRIVATE MANAGEMENT</span><h1>Admin sign in</h1><p class="muted">Enter your administrator password. A free authenticator-app verification code is required next.</p>
+<label class="form-label" for="adminPassword">Password</label><input id="adminPassword" class="form-control mb-3" type="password" name="password" autocomplete="current-password" required autofocus>
+<button class="btn btn-brand w-100">Sign in</button>
+</form></div></section>{% endblock %}

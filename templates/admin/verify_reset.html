@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Verify Admin Recovery | TerraStriders{% endblock %}{% block content %}
+<section class="section-pad"><div class="form-shell"><form method="post" class="form-card"><input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<span class="eyebrow">PHONE VERIFICATION</span><h1>Enter your OTP</h1><p class="muted">Enter the 6-digit SMS code sent to <strong>{{ phone }}</strong>.</p>
+<label class="form-label" for="otpCode">6-digit verification code</label><input id="otpCode" class="form-control mb-3" name="code" inputmode="numeric" autocomplete="one-time-code" minlength="6" maxlength="6" pattern="[0-9]{6}" required autofocus>
+<button class="btn btn-brand w-100" type="submit">Verify mobile number</button><p class="text-center mt-3 mb-0"><a href="{{ url_for('admin_forgot_password') }}">Request a new code</a></p>
+</form></div></section>{% endblock %}
