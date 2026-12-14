@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}{{ item.name }} | TerraStriders{% endblock %}
+{% block content %}
+<section class="terra-page-hero detail-hero" {% if item.image_url %}style="--detail-image:url('{{ item.image_url }}')"{% endif %}>
+  <div class="container">
+    <span class="terra-kicker">{{ item.state }}{% if item.district %} · {{ item.district }}{% endif %} · {{ item.category }}</span>
+    <h1>{{ item.name }}</h1><p>{{ item.short_description }}</p>
+    <div class="d-flex flex-wrap gap-3">
+      <a class="btn btn-brand btn-lg" href="{{ url_for('book',slug=item.slug) }}" data-open-booking>Book journey →</a>
+      <a class="btn btn-outline-light btn-lg" href="https://wa.me/{{ business_phone }}?text={{ ('Hello TerraStriders, I am interested in '+item.name)|urlencode }}" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+  </div>
+</section>
+{% if item.gallery and item.gallery != "[]" %}
+<section class="detail-gallery"><div class="container">
+  <div class="adventure-heading"><div><span class="terra-kicker">MOMENTS FROM THE TRAIL</span><h2>Trip gallery</h2></div></div>
+  <div class="row g-3">{% for photo in item.gallery|from_json %}<div class="col-6 col-md-4"><img src="{{ url_for('uploaded_file',filename=photo) }}" class="img-fluid rounded-4" alt="{{ item.name }} photo"></div>{% endfor %}</div>
+</div></section>
+{% endif %}
+<section class="detail-content-section"><div class="container detail-layout">
+  <article><span class="terra-kicker">THE EXPERIENCE</span>
+    <h2>{{ 'About Trek' if 'Trek' in item.category else ('About Camp' if 'Camp' in item.category else 'About Trip') }}</h2>
+    <div class="content-block">{{ item.itinerary or item.history or item.short_description or 'Details will be updated soon.' }}</div>
+  </article>
+  <aside class="booking-aside"><span class="terra-kicker">MAKE IT HAPPEN</span><h3>₹{{ "%.0f"|format(item.price) }} <small>/ person approx.</small></h3>
+    <p>{{ item.duration }} · {{ item.difficulty }}</p><a class="btn btn-brand w-100" href="{{ url_for('book',slug=item.slug) }}" data-open-booking>Book now →</a>
+    <small class="muted">Price, availability, access and permissions must be reconfirmed before payment.</small>
+  </aside>
+</div></section>
+<div class="ts-modal-backdrop" id="bookingModal" aria-hidden="true"><section class="ts-modal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+  <button type="button" class="ts-modal-close" aria-label="Close booking form" data-close-booking>×</button>
+  <span class="terra-kicker">BOOKING REQUEST · {{ item.name }}</span><h2 id="bookingModalTitle">Let’s get you out there.</h2>
+  <p>Submit your details. Availability and final payment will be confirmed by TerraStriders.</p>
+  <form method="post" action="{{ url_for('book',slug=item.slug) }}" class="ts-quote-form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Full name *<input name="name" required autocomplete="name"></label>
+    <div class="ts-form-row"><label>WhatsApp / phone *<input name="phone" type="tel" required placeholder="+91"></label><label>Email<input name="email" type="email"></label></div>
+    <div class="ts-form-row"><label>Travel date *<input name="travel_date" type="date" required></label><label>Travellers<input name="travellers" type="number" min="1" value="1"></label></div>
+    <button class="btn btn-brand" type="submit">Continue to booking →</button>
+  </form>
+</section></div>
+<script>
+(()=>{const modal=document.getElementById('bookingModal');if(!modal)return;
+const open=()=>{modal.classList.add('is-open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open')};
+const close=()=>{modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open')};
+document.querySelectorAll('[data-open-booking]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();open()}));
+modal.querySelectorAll('[data-close-booking]').forEach(el=>el.addEventListener('click',close));
+modal.addEventListener('click',e=>{if(e.target===modal)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});})();
+</script>
+{% endblock %}
