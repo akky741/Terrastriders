@@ -1,0 +1,73 @@
+/* TerraStriders editorial interface — black / ember orange / warm field accents */
+:root{--ts-black:#111411;--ts-panel:#191e19;--ts-panel-2:#202720;--ts-paper:#f4f1ea;--ts-muted:#a8afa5;--ts-orange:#c95b2b;--ts-gold:#d4af6a;--ts-olive:#8fa668}
+body.terra-dark{background:var(--ts-black);color:var(--ts-paper);font-family:"Plus Jakarta Sans","DM Sans",sans-serif}
+.terra-dark h1,.terra-dark h2,.terra-dark h3{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.025em;font-weight:600}
+.terra-dark p{color:#c2c7bd}
+.site-nav{background:rgba(17,20,17,.91)!important;backdrop-filter:blur(20px);border-bottom:1px solid rgba(244,241,234,.12);padding:12px 0}
+.site-nav .navbar-brand{margin-right:28px}.brand-logo{width:58px;height:58px;object-fit:contain;border-radius:50%}
+.site-nav .nav-link{font:600 11px "JetBrains Mono",monospace;letter-spacing:.035em;text-transform:uppercase;color:#e8e8df!important;padding:14px 10px!important}
+.site-nav .nav-link:hover,.site-nav .nav-link:focus{color:var(--ts-gold)!important}
+.site-nav .navbar-toggler{border-color:#687064}.site-nav .navbar-toggler-icon{filter:invert(1)}
+.btn-brand,.terra-dark .btn-brand{background:var(--ts-orange);border:1px solid var(--ts-orange);color:#fff;border-radius:3px;padding:13px 22px;font:700 11px "JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase;box-shadow:0 8px 24px #0004}
+.btn-brand:hover,.terra-dark .btn-brand:hover{background:#e06c36;border-color:#e06c36;color:white;transform:translateY(-2px)}
+.terra-dark .btn-outline-light{border-radius:3px;font:600 11px "JetBrains Mono",monospace;text-transform:uppercase}
+.experience-parent,.mega-parent{position:static}
+.experience-mega,.destination-mega{position:absolute!important;top:100%;left:50%;transform:translateX(-50%);width:min(900px,calc(100vw - 36px));padding:22px 26px;background:#171c17;border:1px solid #495044;border-radius:3px;box-shadow:0 24px 70px #000b;color:var(--ts-paper);margin-top:0}
+.experience-mega-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid #394138;font:500 10px "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--ts-gold)}
+.experience-mega-top a,.mega-view-all{color:#f1a16f;font:600 11px "JetBrains Mono",monospace;text-decoration:none}
+.experience-city-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding-top:18px}
+.experience-city h6{font:600 12px "JetBrains Mono",monospace;color:var(--ts-olive);text-transform:uppercase;margin-bottom:10px}
+.experience-city>a{display:block;padding:9px 0;border-bottom:1px solid #303830;color:#f1f0e9;font-size:13px}
+.experience-city>a:hover{color:var(--ts-gold)}.experience-city small{display:block;color:#939c91;font:10px "JetBrains Mono",monospace;margin-top:3px}
+.mega-empty{font-size:12px;color:#8e978d}.mega-title{font:11px "JetBrains Mono",monospace;color:var(--ts-gold);margin-bottom:14px}
+.destination-mega .state-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.state-menu-group{border:1px solid #374037;padding:10px}.state-menu-group summary{cursor:pointer;color:#f4f1ea;font:600 12px "JetBrains Mono",monospace}
+.state-category-list{padding-top:10px}.state-category-group{margin-bottom:12px}.state-category-group b{display:block;color:var(--ts-olive);font-size:10px;text-transform:uppercase}
+.state-category-group a{display:block;color:#e5e7df;font-size:11px;padding:4px 0}.state-category-group a small{display:block;color:#8e978d}
+.terra-hero{min-height:740px;background:#172019;position:relative;isolation:isolate}
+.terra-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,14,11,.92),rgba(10,14,11,.58) 48%,rgba(10,14,11,.1)),var(--page-background);background-size:cover;background-position:center;z-index:-1}
+.terra-hero-shade{background:linear-gradient(90deg,rgba(10,14,11,.65),rgba(10,14,11,.08))}
+.terra-hero-content{padding-top:130px;padding-bottom:110px}
+.terra-kicker,.eyebrow{font:500 10px "JetBrains Mono",monospace;letter-spacing:.16em;color:var(--ts-gold);text-transform:uppercase}
+.terra-hero h1{font-size:clamp(58px,8vw,112px);line-height:.91;max-width:850px;color:#f5f1e9}
+.terra-hero h1 em,.terra-dark h2 em{color:var(--ts-gold);font-style:italic}
+.terra-hero-content>p{max-width:520px;font-size:15px;line-height:1.8;color:#d0d2c9;margin:26px 0}
+.terra-hero-tags{font:10px "JetBrains Mono",monospace;color:#c2c8bb;gap:20px}
+.hero-bottom-label{color:#d4af6a;font:10px "JetBrains Mono",monospace;letter-spacing:.2em}
+.adventure-section,.terra-why,.terra-reviews,.terra-awards{background:var(--ts-black);color:var(--ts-paper);padding:76px 0}
+.adventure-heading h2,.terra-why h2,.terra-reviews h2,.terra-awards h2{font-size:clamp(38px,5vw,60px);color:var(--ts-paper)}
+.adventure-heading{margin-bottom:28px}.adventure-heading p{color:var(--ts-muted)}
+.adventure-card,.review-card,.award-card{background:var(--ts-panel);border:1px solid #30382f;color:var(--ts-paper);border-radius:2px;overflow:hidden}
+.adventure-photo{min-height:240px;background-color:#29352a}
+.adventure-card-body{padding:22px}.adventure-card-body small,.adventure-card-body p{color:#aab2a7}
+.adventure-card-body h3{font-size:27px}.adventure-card-body h3 a{color:#f4f1ea}
+.adventure-card-foot{border-top:1px solid #394139;padding-top:15px}.adventure-card-foot b{color:var(--ts-gold)}
+.text-link,.adventure-card-foot a{color:#e58b5b}
+.terra-page-hero{padding:110px 0 65px;background:linear-gradient(100deg,#141a15,#20291f);color:var(--ts-paper)}
+.terra-page-hero h1{font-size:clamp(46px,7vw,82px);color:#f4f1ea}.terra-page-hero p{max-width:680px}
+.listing-page-section{padding-top:35px}
+.experience-search{display:grid;grid-template-columns:minmax(220px,2fr) minmax(130px,1fr) minmax(130px,1fr) auto auto;gap:12px;align-items:end;background:#1a201a;border:1px solid #394239;padding:18px;margin-bottom:44px}
+.search-field label{display:block;color:var(--ts-gold);font:10px "JetBrains Mono",monospace;text-transform:uppercase;margin-bottom:7px}
+.search-field input,.search-field select{width:100%;background:#101510;border:1px solid #465044;color:#f4f1ea;border-radius:2px;padding:12px;font-size:12px;min-height:44px}
+.search-field input:focus,.search-field select:focus{outline:1px solid var(--ts-gold);border-color:var(--ts-gold)}
+.search-submit{white-space:nowrap;padding:13px 18px}.search-reset{color:#d5b579;font:10px "JetBrains Mono",monospace;padding:13px 0}
+.listing-count{color:#b5bdaf;font:10px "JetBrains Mono",monospace}
+.terra-why{background:#171e17}.terra-why-grid{gap:55px}.terra-why-points article{border-bottom:1px solid #3a4339}.terra-why-points article b{color:var(--ts-orange)}
+.terra-reviews{background:#111411}.review-card{padding:24px}.review-card p{color:#d3d5cc}.review-card b{color:var(--ts-gold)}
+.terra-awards{background:#171e17}
+.footer{background:#0c0f0c;color:#c3c8bf;border-top:1px solid #303830}.footer-grid{padding-top:55px;padding-bottom:45px}.footer-grid b{color:var(--ts-gold);font:600 10px "JetBrains Mono",monospace;text-transform:uppercase}.footer-grid a,.footer-grid span{color:#b9c0b6;font-size:12px}.footer-brand .brand-logo{width:75px;height:75px}.footer-brand{display:inline-flex}.footer-brand .brand-word{display:none}
+.footer-bottom{border-top:1px solid #303830;color:#899287;font:10px "JetBrains Mono",monospace;padding:16px 0}.footer-bottom a{color:var(--ts-gold)}
+.empty-section{background:#1a201a;border:1px solid #374037;color:#b9c0b6;padding:30px}
+.admin-box,.admin-list-row{background:#1a201a!important;color:#f4f1ea!important;border-color:#394239!important}.admin-box p,.admin-box small,.admin-list-row small{color:#aeb6aa}
+@media(min-width:1200px){.experience-parent:focus-within>.experience-mega,.mega-parent:focus-within>.destination-mega{display:block}}
+@media(max-width:1199px){.experience-mega,.destination-mega{position:static!important;transform:none;width:100%;box-shadow:none;margin:0 0 12px}.site-nav .navbar-collapse{max-height:80vh;overflow-y:auto}.experience-city-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:767px){.terra-hero{min-height:650px}.terra-hero-content{padding-top:95px;padding-bottom:85px}.terra-hero h1{font-size:58px}.experience-search{grid-template-columns:1fr 1fr}.search-wide{grid-column:1/-1}.search-submit{width:100%}.destination-mega .state-grid{grid-template-columns:1fr 1fr}.experience-city-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.experience-search{grid-template-columns:1fr}.search-wide{grid-column:auto}.destination-mega .state-grid{grid-template-columns:1fr}.experience-city-grid{grid-template-columns:1fr}.terra-page-hero{padding-top:80px}}
+
+.ts-modal-backdrop{position:fixed;inset:0;z-index:3000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,8,5,.76);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.ts-modal-backdrop.is-open{display:flex}.ts-modal{position:relative;width:min(640px,100%);max-height:90vh;overflow:auto;background:#171d17;border:1px solid #58604e;padding:34px;color:#f4f1ea;box-shadow:0 28px 100px #000c}
+.ts-modal h2{font-size:48px;color:#f4f1ea;margin:10px 0}.ts-modal>p{font-size:13px;color:#b9c0b5}.ts-modal-close{position:absolute;right:16px;top:12px;background:none;border:0;color:#f4f1ea;font-size:32px;line-height:1}
+.ts-quote-form{display:grid;gap:13px;margin-top:20px}.ts-quote-form label{display:block;color:#d4af6a;font:10px "JetBrains Mono",monospace;text-transform:uppercase}
+.ts-quote-form input,.ts-quote-form select,.ts-quote-form textarea{display:block;width:100%;margin-top:6px;padding:11px;background:#0e130e;border:1px solid #465044;border-radius:2px;color:#f4f1ea;font:12px "Plus Jakarta Sans",sans-serif}
+.ts-form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.modal-open{overflow:hidden}
+@media(max-width:600px){.ts-modal{padding:26px 18px}.ts-modal h2{font-size:38px}.ts-form-row{grid-template-columns:1fr}}
