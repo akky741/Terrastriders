@@ -1,0 +1,64 @@
+/* TerraStriders: cinematic dark/photo theme with contrast-aware light surfaces */
+:root{--ts-night:#101914;--ts-panel:#18231c;--ts-panel-2:#202d24;--ts-paper:#f5f4ed;--ts-muted:#c0c9bf;--ts-orange:#e87932;--ts-gold:#f0c477;--ts-line:rgba(240,244,235,.18)}
+html{scroll-behavior:smooth}
+body{background:var(--ts-night);color:var(--ts-paper);font-family:"Plus Jakarta Sans","DM Sans",sans-serif}
+body p{color:#c5cec5}
+body h1,body h2,body h3,body h4,body h5{color:var(--ts-paper)}
+/* Navigation: hover reveals a rich menu; the actual category link still navigates on click. */
+.site-nav{position:relative;background:rgba(13,21,17,.91)!important;border-bottom:1px solid rgba(255,255,255,.15)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 8px 30px rgba(0,0,0,.24);z-index:1100}
+.site-nav .nav-link{color:#fff!important;font-weight:700;text-shadow:0 1px 8px rgba(0,0,0,.45);border-radius:8px;transition:background .2s,color .2s,transform .2s}
+.site-nav .nav-link:hover,.site-nav .nav-link:focus-visible,.site-nav .nav-link[aria-expanded="true"]{color:#ffd08a!important;background:rgba(255,255,255,.12);transform:translateY(-1px)}
+.site-nav .navbar-toggler{border-color:rgba(255,255,255,.5)}.site-nav .navbar-toggler-icon{filter:invert(1)}
+.experience-parent,.mega-parent{position:static!important}
+.experience-mega,.destination-mega{position:absolute!important;top:100%!important;left:50%!important;transform:translateX(-50%)!important;width:max-content!important;min-width:min(560px,calc(100vw - 28px));max-width:min(1040px,calc(100vw - 28px));max-height:min(74vh,680px);overflow:auto;margin:0!important;padding:22px!important;background:rgba(18,29,22,.97)!important;color:#f7f5ed!important;border:1px solid rgba(255,255,255,.2)!important;border-radius:14px!important;box-shadow:0 24px 70px rgba(0,0,0,.48)!important;backdrop-filter:blur(18px)}
+.experience-mega:before,.destination-mega:before{content:"";position:absolute;left:0;right:0;top:-14px;height:16px;background:transparent}
+.experience-mega-top{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-bottom:13px;border-bottom:1px solid var(--ts-line);color:var(--ts-gold);font-size:11px;font-weight:800;letter-spacing:.13em}
+.experience-mega-top a,.mega-view-all{color:#ffb36d!important;font-weight:800;text-decoration:none}
+.experience-city-grid{display:grid;grid-template-columns:repeat(var(--menu-columns,2),minmax(190px,1fr));gap:14px;padding-top:16px}
+.experience-city{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:10px;padding:14px}
+.experience-city h6{color:#f3c77f;font-size:12px;font-weight:800;margin-bottom:9px}
+.experience-city>a{display:block;padding:9px 2px;border-bottom:1px solid rgba(255,255,255,.1);color:#fff!important;font-size:13px;font-weight:700;text-decoration:none;transition:padding .16s,color .16s}
+.experience-city>a:last-child{border-bottom:0}.experience-city>a:hover,.experience-city>a:focus-visible{padding-left:8px;color:#ffc47d!important}
+.experience-city small{display:block;color:#c0c9bf!important;font-size:10px;margin-top:3px}
+.mega-title{color:var(--ts-gold);font-size:11px;font-weight:800;margin-bottom:14px}
+.destination-mega .state-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.state-menu-group{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:9px;padding:11px 13px}
+.state-menu-group:hover,.state-menu-group[open]{border-color:#d89b56;background:rgba(255,255,255,.09)}
+.state-menu-group summary{list-style:none;display:flex;justify-content:space-between;gap:8px;cursor:pointer;color:#fff;font-size:12px;font-weight:800}.state-menu-group summary::-webkit-details-marker{display:none}.state-menu-group summary:after{content:"＋";color:var(--ts-gold)}.state-menu-group[open] summary:after{content:"−"}
+.state-category-list{padding-top:10px}.state-category-group{margin:0 0 10px}.state-category-group b{display:block;color:var(--ts-gold);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.state-category-group a{display:block;color:#f5f5ef!important;font-size:11px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.08);text-decoration:none}.state-category-group a:hover{color:#ffc47d!important}.state-category-group a small{display:block;color:#c0c9bf!important}
+.mega-view-all{display:inline-block;margin-top:12px}
+/* Photo-led page headers: local uploaded image, with dark gradient for white type. */
+.terra-hero,.terra-page-hero,.page-hero{position:relative;isolation:isolate;overflow:hidden;color:#fff!important;background:#18241c!important}
+.terra-page-hero,.page-hero{padding:100px 0 76px!important;background-image:linear-gradient(90deg,rgba(7,16,11,.84),rgba(7,16,11,.46) 58%,rgba(7,16,11,.28)),var(--page-background)!important;background-size:cover!important;background-position:center 48%!important}
+.terra-page-hero:before,.page-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,16,11,.18),rgba(7,16,11,.05));opacity:1}
+.terra-page-hero h1,.page-hero h1,.terra-hero h1{color:#fff!important;text-shadow:0 3px 24px rgba(0,0,0,.42)}
+.terra-page-hero p,.page-hero p,.terra-hero p{color:#f0f2ec!important;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.terra-kicker,.eyebrow{color:#ffd08a!important}
+.terra-page-hero .btn-outline-dark,.page-hero .btn-outline-dark{color:#fff!important;border-color:rgba(255,255,255,.8)!important;background:rgba(0,0,0,.2)}
+.terra-hero{min-height:700px}.terra-hero:before{background-image:linear-gradient(90deg,rgba(6,16,11,.76),rgba(6,16,11,.36) 55%,rgba(6,16,11,.08)),var(--page-background);background-size:cover;background-position:center}
+/* Dark photographic sections and cards. */
+.adventure-section,.terra-why,.terra-reviews,.terra-awards,.listing-page-section{background:#111a14!important;color:#f5f4ed!important}
+.adventure-heading h2,.terra-why h2,.terra-reviews h2,.terra-awards h2{color:#fff!important}
+.adventure-heading p,.listing-count{color:#c4cdc3!important}
+.adventure-card,.review-card,.award-card{background:#1b281f!important;color:#f4f3ec!important;border:1px solid rgba(255,255,255,.14)!important;box-shadow:0 12px 32px rgba(0,0,0,.22)!important}
+.adventure-card-body h3 a,.adventure-card-body h3{color:#fff!important}.adventure-card-body p,.adventure-card-body small,.review-card p,.review-card small,.award-card p{color:#c2cbc1!important}
+.adventure-card-foot{border-color:rgba(255,255,255,.15)!important}.adventure-card-foot>b{color:#ffd08a!important}.text-link,.adventure-card-foot a{color:#ffb36d!important}
+.adventure-photo{position:relative;background-color:#28382c;background-size:cover;background-position:center;min-height:230px}.adventure-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.25),transparent 65%);pointer-events:none}
+.experience-search{background:#1b281f!important;border:1px solid rgba(255,255,255,.16)!important}.search-field label{color:#ffd08a!important}.search-field input,.search-field select{background:#101912!important;color:#fff!important;border:1px solid #526052!important}.search-field input::placeholder{color:#b9c2b8}.search-reset{color:#ffd08a!important}
+/* Keep genuinely light surfaces legible: black/dark text on white or cream backgrounds. */
+.booking-aside,.contact-card,.form-card,.booking-form,.admin-box,.testimonial-card,.light-surface{background:#fff!important;color:#17251e!important}
+.booking-aside h1,.booking-aside h2,.booking-aside h3,.contact-card h1,.contact-card h2,.form-card h1,.form-card h2,.booking-form h1,.booking-form h2,.admin-box h1,.admin-box h2,.testimonial-card h1,.testimonial-card h2,.testimonial-card h3{color:#17251e!important}
+.booking-aside p,.contact-card p,.form-card p,.booking-form p,.admin-box p,.testimonial-card p{color:#35443a!important}
+.booking-aside label,.contact-card label,.form-card label,.booking-form label,.admin-box label{color:#17251e!important}
+.form-control,.form-select{background:#fff!important;color:#17251e!important;border-color:#cbd3cb!important}
+.detail-layout article p,.content-block{color:#d0d7cf!important}
+.detail-content-section,.booking-page-wrap{background:#121b15!important;color:#f5f4ed!important}
+.footer{background:#0a100c!important;color:#f4f3ec!important;border-top:1px solid rgba(255,255,255,.14)}.footer-grid p,.footer-grid a,.footer-grid span{color:#d1d8d0!important}.footer-grid b{color:#ffd08a!important}.footer-bottom{color:#aeb8ad!important}.footer-bottom a{color:#ffd08a!important}
+.empty-section{background:#1b281f!important;color:#e9eee7!important;border:1px solid rgba(255,255,255,.16)!important}
+.admin-menu a{background:#fff!important;color:#17251e!important}.admin-menu a b{color:#d65f2e!important}
+.ts-modal{background:#fff!important;color:#17251e!important}.ts-modal h2{color:#17251e!important}.ts-modal>p{color:#47554b!important}.ts-modal-close{color:#17251e!important}.ts-quote-form label{color:#26382c!important}.ts-quote-form input,.ts-quote-form select,.ts-quote-form textarea{background:#fff!important;color:#17251e!important;border:1px solid #cbd3cb!important}
+/* Mobile: keep category links navigable and expose a separate menu control. */
+.nav-menu-toggle{display:none}
+@media(min-width:1200px){.experience-parent:focus-within>.experience-mega,.mega-parent:focus-within>.destination-mega{display:block!important}}
+@media(max-width:1199px){.site-nav .navbar-collapse{max-height:80vh;overflow-y:auto}.experience-mega,.destination-mega{position:static!important;left:auto!important;transform:none!important;width:100%!important;min-width:0;max-width:none;max-height:55vh;margin:6px 0 12px!important;box-shadow:none!important}.experience-city-grid{grid-template-columns:1fr 1fr}.destination-mega .state-grid{grid-template-columns:1fr 1fr}.nav-menu-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:5px;width:32px;height:32px;border:1px solid rgba(255,255,255,.25);border-radius:7px;background:rgba(255,255,255,.1);color:#fff}.experience-parent,.mega-parent{display:grid!important;grid-template-columns:1fr auto;align-items:center}.experience-parent>.dropdown-menu,.mega-parent>.dropdown-menu{grid-column:1/-1}}
+@media(max-width:600px){.terra-page-hero,.page-hero{padding:78px 0 58px!important}.experience-city-grid,.destination-mega .state-grid{grid-template-columns:1fr}.terra-hero{min-height:640px}}

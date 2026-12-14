@@ -1,0 +1,42 @@
+/* TerraStriders responsive layout improvements */
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+img,video,iframe,svg{max-width:100%}
+img,video{height:auto}
+.container{width:100%;}
+body{overflow-wrap:break-word}
+button,a,input,select,textarea{max-width:100%}
+@media(max-width:991.98px){
+ .terra-hero-layout,.booking-layout,.terra-intro{grid-template-columns:1fr!important}
+ .expedition-console{width:100%;max-width:100%}
+ .upcoming-showcase-grid,.awards-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .admin-menu{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:767.98px){
+ .container{padding-left:18px;padding-right:18px}
+ .terra-hero{min-height:0!important}
+ .terra-hero-layout{display:flex!important;flex-direction:column;gap:28px;padding-top:54px;padding-bottom:44px}
+ .terra-hero-content{width:100%;padding:0!important}
+ .terra-hero h1{font-size:clamp(36px,10vw,54px)!important;line-height:1.05;overflow-wrap:anywhere}
+ .terra-hero-content .d-flex{gap:10px!important}
+ .terra-hero-content .btn{width:100%;justify-content:center}
+ .expedition-console{margin:0;width:100%;min-width:0}
+ .expedition-tabs{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+ .upcoming-showcase-grid,.awards-grid{grid-template-columns:1fr!important}
+ .adventure-heading{align-items:flex-start;flex-direction:column;gap:12px}
+ .horizontal-track{overflow-x:auto}
+ .booking-layout{display:flex!important;flex-direction:column}
+ .booking-summary,.booking-form,.enquiry-glass-card{width:100%;min-width:0}
+ .admin-menu{grid-template-columns:1fr!important}
+ table{display:block;max-width:100%;overflow-x:auto;white-space:nowrap}
+ .footer-grid,.social-footer{flex-wrap:wrap}
+ .section-pad,.adventure-section{padding-top:42px;padding-bottom:42px}
+ input,select,textarea{font-size:16px!important}
+}
+@media(max-width:420px){
+ .container{padding-left:14px;padding-right:14px}
+ .terra-hero h1{font-size:36px!important}
+ .terra-hero-tags{gap:9px 12px}
+ .btn{white-space:normal}
+ .adventure-heading h2,.terra-reviews h2,.terra-awards h2{font-size:31px!important}
+}
