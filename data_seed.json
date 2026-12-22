@@ -1,0 +1,207 @@
+[
+  {
+    "id": "kalsubai",
+    "shortName": "Kalsubai",
+    "title": "Kalsubai Summit Night Trek",
+    "region": "sahyadri",
+    "terrain": "fort",
+    "terrainLabel": "Fort & Ridge Trek",
+    "difficulty": "Moderate",
+    "altitude": "5,400 FT",
+    "distance": "6.8 KM",
+    "duration": "1N / 1D",
+    "hubs": [
+      "Mumbai",
+      "Pune"
+    ],
+    "nextDeparture": "SAT · 22:30 IST",
+    "seatsLeft": 4,
+    "price": "₹1,499",
+    "coordinates": "19°36′01″N 73°42′33″E",
+    "sparklinePoints": "0,64 45,58 95,48 145,42 195,24 245,18 280,8 320,38",
+    "image": "https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&w=1000&q=80",
+    "summary": "Scale the highest pinnacle of the Sahyadri range under starlight to witness an unbroken sea of clouds at dawn.",
+    "itinerary": [
+      "22:30 IST — Depart Mumbai (Borivali–Panvel) & Pune (FC Rd–Wakad) in private AC coach.",
+      "02:45 IST — Arrive at Bari base village; safety briefing, headlamp check & warm-up.",
+      "05:45 IST — Summit Kalsubai Peak (5,400 ft) via iron ladders for 360° Sahyadri sunrise.",
+      "09:30 IST — Descend to Bari for authentic rural Maharashtrian breakfast; return by 15:30 IST."
+    ],
+    "gear": [
+      "2L Hydration",
+      "Headlamp / Torch",
+      "High-Grip Trek Shoes",
+      "Light Windcheater"
+    ]
+  },
+  {
+    "id": "harishchandragad",
+    "shortName": "Konkankada",
+    "title": "Harishchandragad Konkankada Ridge",
+    "region": "sahyadri",
+    "terrain": "fort",
+    "terrainLabel": "Fort & Ridge Trek",
+    "difficulty": "Endurance",
+    "altitude": "4,670 FT",
+    "distance": "11.4 KM",
+    "duration": "2D / 1N",
+    "hubs": [
+      "Mumbai",
+      "Pune"
+    ],
+    "nextDeparture": "FRI · 23:00 IST",
+    "seatsLeft": 3,
+    "price": "₹1,899",
+    "coordinates": "19°23′20″N 73°46′36″E",
+    "sparklinePoints": "0,66 55,60 110,36 165,30 220,12 265,16 320,52",
+    "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "summary": "Traverse ancient rock-cut caves and stand on the dramatic concave precipice of Konkankada overlooking the Konkan.",
+    "itinerary": [
+      "Day 1 · 06:30 IST — Arrive at Pachnai base, breakfast, and ascend through cloud-forested ridges.",
+      "Day 1 · 16:30 IST — Sunset at Konkankada amphitheater cliff; village dinner & alpine tent stay.",
+      "Day 2 · 06:00 IST — Sunrise trek to Taramati Peak (4,690 ft), Kedareshwar Cave darshan & descent."
+    ],
+    "gear": [
+      "25L Rucksack",
+      "Sleeping Layer / Fleece",
+      "Trekking Pole",
+      "Personal Trail Snacks"
+    ]
+  },
+  {
+    "id": "sandhan",
+    "shortName": "Sandhan",
+    "title": "Sandhan Valley Rappelling & Camp",
+    "region": "sahyadri",
+    "terrain": "canyon",
+    "terrainLabel": "Valley & Canyon",
+    "difficulty": "Moderate",
+    "altitude": "3,800 FT",
+    "distance": "8.2 KM",
+    "duration": "2D / 1N",
+    "hubs": [
+      "Mumbai",
+      "Pune"
+    ],
+    "nextDeparture": "SAT · 05:30 IST",
+    "seatsLeft": 5,
+    "price": "₹2,299",
+    "coordinates": "19°30′45″N 73°41′10″E",
+    "sparklinePoints": "0,16 50,24 105,46 165,62 225,58 275,40 320,34",
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80",
+    "summary": "Descend into Asia’s second-largest canyon between 200-ft basalt walls with technical rope rappelling and canyon camping.",
+    "itinerary": [
+      "Day 1 · 10:30 IST — Arrive at Samrad plateau; harness fitting and technical 45-ft rock rappel.",
+      "Day 1 · 17:30 IST — Pitch alpine tents at the valley floor; campfire dinner & Milky Way stargazing.",
+      "Day 2 · 07:30 IST — Ascend out of the gorge via Karoli Ghat route and depart post-lunch."
+    ],
+    "gear": [
+      "Quick-Dry Apparel",
+      "Closed-Toe Grip Footwear",
+      "2L Water",
+      "Light Jacket"
+    ]
+  },
+  {
+    "id": "hampta",
+    "shortName": "Hampta Pass",
+    "title": "Hampta Pass Alpine Crossing",
+    "region": "himalaya",
+    "terrain": "alpine",
+    "terrainLabel": "High-Altitude Expedition",
+    "difficulty": "Endurance",
+    "altitude": "14,100 FT",
+    "distance": "26.0 KM",
+    "duration": "5D / 4N",
+    "hubs": [
+      "Mumbai",
+      "Pune"
+    ],
+    "nextDeparture": "NEXT EXPEDITION",
+    "seatsLeft": 6,
+    "price": "₹11,499",
+    "coordinates": "32°14′52″N 77°16′18″E",
+    "sparklinePoints": "0,68 60,54 120,42 180,26 235,8 280,32 320,40",
+    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "summary": "Cross from lush Kullu pine meadows over a dramatic 14,100-ft snow pass into the stark desert valleys of Lahaul & Chandratal.",
+    "itinerary": [
+      "Day 1–2 — Manali acclimatization, Jobra drive & trek through alpine oak forests to Jwara.",
+      "Day 3 — Summit push across Hampta Pass (14,100 ft) with panoramic Indrasan peak views; descend to Shea Goru.",
+      "Day 4–5 — Drive to high-altitude Chandratal Lake (14,000 ft) and return via Atal Tunnel."
+    ],
+    "gear": [
+      "3-Layer Thermal System",
+      "Ankle-High Snow Boots",
+      "UV400 Sunglasses",
+      "40L–50L Backpack"
+    ]
+  },
+  {
+    "id": "bhandardara",
+    "shortName": "Arthur Lake",
+    "title": "Bhandardara Lakeside & Forest Camp",
+    "region": "sahyadri",
+    "terrain": "camp",
+    "terrainLabel": "Lakeside & Forest Camp",
+    "difficulty": "Beginner",
+    "altitude": "2,400 FT",
+    "distance": "4.0 KM",
+    "duration": "2D / 1N",
+    "hubs": [
+      "Mumbai",
+      "Pune"
+    ],
+    "nextDeparture": "SAT · 14:00 IST",
+    "seatsLeft": 7,
+    "price": "₹1,899",
+    "coordinates": "19°32′50″N 73°45′12″E",
+    "sparklinePoints": "0,52 65,48 130,50 195,44 260,48 320,46",
+    "image": "https://images.unsplash.com/photo-1499678329028-101435549a4e?auto=format&fit=crop&w=1000&q=80",
+    "summary": "Unhurried waterfront canvas tents beside Arthur Lake with guided forest walks, Randha Falls, and acoustic campfire evenings.",
+    "itinerary": [
+      "Day 1 · 16:30 IST — Check into private lakeside campsite; sunset kayaking & lakeside tea.",
+      "Day 1 · 20:30 IST — Wood-fired barbecue, acoustic storytelling & telescope stargazing.",
+      "Day 2 · 07:30 IST — Guided birding & forest trail to Amruteshwar Temple and Umbrella Falls."
+    ],
+    "gear": [
+      "Comfortable Walking Shoes",
+      "Evening Fleece",
+      "Reusable Bottle",
+      "Camera / Binoculars"
+    ]
+  },
+  {
+    "id": "rajmachi",
+    "shortName": "Rajmachi",
+    "title": "Rajmachi Twin Citadels & Kondhane",
+    "region": "sahyadri",
+    "terrain": "fort",
+    "terrainLabel": "Fort & Ridge Trek",
+    "difficulty": "Beginner",
+    "altitude": "2,710 FT",
+    "distance": "9.5 KM",
+    "duration": "1D / 1N",
+    "hubs": [
+      "Mumbai",
+      "Pune"
+    ],
+    "nextDeparture": "SUN · 05:00 IST",
+    "seatsLeft": 6,
+    "price": "₹1,399",
+    "coordinates": "18°49′46″N 73°23′44″E",
+    "sparklinePoints": "0,64 60,52 120,38 185,22 245,26 320,60",
+    "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "summary": "Ascend ancient Satavahana trade routes past 2nd-century Buddhist rock-cut caves to Shrivardhan and Manaranjan forts.",
+    "itinerary": [
+      "06:30 IST — Assemble at Kondivade base (Karjat side) for hot breakfast & trail briefing.",
+      "09:00 IST — Explore ancient Kondhane caves and climb to Udhewadi plateau.",
+      "11:30 IST — Summit Shrivardhan citadel overlooking Ulhas Valley; rural lunch & descent."
+    ],
+    "gear": [
+      "2L Hydration",
+      "Trail Shoes",
+      "Sun Cap",
+      "Light Rain Shell"
+    ]
+  }
+]

@@ -1,0 +1,914 @@
+[
+  {
+    "key": "text__t0001",
+    "type": "text",
+    "label": "html",
+    "original": "html"
+  },
+  {
+    "key": "text__t0002",
+    "type": "text",
+    "label": "TerraStriders | Stride Beyond Boundaries — Curated Treks & Alpine Expeditions",
+    "original": "TerraStriders | Stride Beyond Boundaries — Curated Treks & Alpine Expeditions"
+  },
+  {
+    "key": "text__t0003",
+    "type": "text",
+    "label": "Home",
+    "original": "Home"
+  },
+  {
+    "key": "text__t0004",
+    "type": "text",
+    "label": "Weekend Treks",
+    "original": "Weekend Treks"
+  },
+  {
+    "key": "text__t0005",
+    "type": "text",
+    "label": "Weekend Trips",
+    "original": "Weekend Trips"
+  },
+  {
+    "key": "text__t0006",
+    "type": "text",
+    "label": "Campaigns",
+    "original": "Campaigns"
+  },
+  {
+    "key": "text__t0007",
+    "type": "text",
+    "label": "Destinations",
+    "original": "Destinations"
+  },
+  {
+    "key": "text__t0008",
+    "type": "text",
+    "label": "Contact Us",
+    "original": "Contact Us"
+  },
+  {
+    "key": "text__t0009",
+    "type": "text",
+    "label": "Get me a quote",
+    "original": "Get me a quote"
+  },
+  {
+    "key": "text__t0010",
+    "type": "text",
+    "label": "↗",
+    "original": "↗"
+  },
+  {
+    "key": "text__t0011",
+    "type": "text",
+    "label": "Home",
+    "original": "Home"
+  },
+  {
+    "key": "text__t0012",
+    "type": "text",
+    "label": "Weekend Treks",
+    "original": "Weekend Treks"
+  },
+  {
+    "key": "text__t0013",
+    "type": "text",
+    "label": "Weekend Trips",
+    "original": "Weekend Trips"
+  },
+  {
+    "key": "text__t0014",
+    "type": "text",
+    "label": "Campaigns",
+    "original": "Campaigns"
+  },
+  {
+    "key": "text__t0015",
+    "type": "text",
+    "label": "Destinations",
+    "original": "Destinations"
+  },
+  {
+    "key": "text__t0016",
+    "type": "text",
+    "label": "Contact Us",
+    "original": "Contact Us"
+  },
+  {
+    "key": "text__t0017",
+    "type": "text",
+    "label": "WEEKENDS MADE WILDER · SAHYADRIS & BEYOND",
+    "original": "WEEKENDS MADE WILDER · SAHYADRIS & BEYOND"
+  },
+  {
+    "key": "text__t0018",
+    "type": "text",
+    "label": "Leave the ordinary.",
+    "original": "Leave the ordinary."
+  },
+  {
+    "key": "text__t0019",
+    "type": "text",
+    "label": "Find your wild.",
+    "original": "Find your wild."
+  },
+  {
+    "key": "text__t0020",
+    "type": "text",
+    "label": "Bespoke fort ascents, canyon rappelling camps, and high-altitude crossings curated for discerning st",
+    "original": "Bespoke fort ascents, canyon rappelling camps, and high-altitude crossings curated for discerning striders departing every weekend from"
+  },
+  {
+    "key": "text__t0021",
+    "type": "text",
+    "label": "Mumbai & Pune",
+    "original": "Mumbai & Pune"
+  },
+  {
+    "key": "text__t0022",
+    "type": "text",
+    "label": ".",
+    "original": "."
+  },
+  {
+    "key": "text__t0023",
+    "type": "text",
+    "label": "Explore Expeditions",
+    "original": "Explore Expeditions"
+  },
+  {
+    "key": "text__t0024",
+    "type": "text",
+    "label": "↗",
+    "original": "↗"
+  },
+  {
+    "key": "text__t0025",
+    "type": "text",
+    "label": "Get a Custom Quote",
+    "original": "Get a Custom Quote"
+  },
+  {
+    "key": "text__t0026",
+    "type": "text",
+    "label": "19.0760° N",
+    "original": "19.0760° N"
+  },
+  {
+    "key": "text__t0027",
+    "type": "text",
+    "label": "MUMBAI HUBS",
+    "original": "MUMBAI HUBS"
+  },
+  {
+    "key": "text__t0028",
+    "type": "text",
+    "label": "18.5204° N",
+    "original": "18.5204° N"
+  },
+  {
+    "key": "text__t0029",
+    "type": "text",
+    "label": "PUNE HUBS",
+    "original": "PUNE HUBS"
+  },
+  {
+    "key": "text__t0030",
+    "type": "text",
+    "label": "MAX 16",
+    "original": "MAX 16"
+  },
+  {
+    "key": "text__t0031",
+    "type": "text",
+    "label": "STRIDERS / BATCH",
+    "original": "STRIDERS / BATCH"
+  },
+  {
+    "key": "text__t0032",
+    "type": "text",
+    "label": "LIVE TRAIL TELEMETRY // 2026",
+    "original": "LIVE TRAIL TELEMETRY // 2026"
+  },
+  {
+    "key": "text__t0033",
+    "type": "text",
+    "label": "NEXT: SAT 22:30 IST",
+    "original": "NEXT: SAT 22:30 IST"
+  },
+  {
+    "key": "text__t0034",
+    "type": "text",
+    "label": "19°32'28\"N 73°42'33\"E · SAHYADRI CREST LINE",
+    "original": "19°32'28\"N 73°42'33\"E · SAHYADRI CREST LINE"
+  },
+  {
+    "key": "text__t0035",
+    "type": "text",
+    "label": "01 // ROUTE DOSSIERS & ELEVATION PROFILES",
+    "original": "01 // ROUTE DOSSIERS & ELEVATION PROFILES"
+  },
+  {
+    "key": "text__t0036",
+    "type": "text",
+    "label": "Trail Finder & Elevation Explorer",
+    "original": "Trail Finder & Elevation Explorer"
+  },
+  {
+    "key": "text__t0037",
+    "type": "text",
+    "label": "Filter upcoming small-group departures by pickup hub, terrain archetype, or technical grade. Inspect",
+    "original": "Filter upcoming small-group departures by pickup hub, terrain archetype, or technical grade. Inspect full elevation profiles and gear manifests before reserving."
+  },
+  {
+    "key": "text__t0038",
+    "type": "text",
+    "label": "TERRAIN:",
+    "original": "TERRAIN:"
+  },
+  {
+    "key": "text__t0039",
+    "type": "text",
+    "label": "All Routes",
+    "original": "All Routes"
+  },
+  {
+    "key": "text__t0040",
+    "type": "text",
+    "label": "Fort & Ridge Treks",
+    "original": "Fort & Ridge Treks"
+  },
+  {
+    "key": "text__t0041",
+    "type": "text",
+    "label": "Valley & Canyon",
+    "original": "Valley & Canyon"
+  },
+  {
+    "key": "text__t0042",
+    "type": "text",
+    "label": "Lakeside & Forest Camps",
+    "original": "Lakeside & Forest Camps"
+  },
+  {
+    "key": "text__t0043",
+    "type": "text",
+    "label": "High-Altitude Expeditions",
+    "original": "High-Altitude Expeditions"
+  },
+  {
+    "key": "text__t0044",
+    "type": "text",
+    "label": "HUB:",
+    "original": "HUB:"
+  },
+  {
+    "key": "text__t0045",
+    "type": "text",
+    "label": "Mumbai & Pune",
+    "original": "Mumbai & Pune"
+  },
+  {
+    "key": "text__t0046",
+    "type": "text",
+    "label": "Mumbai Departure",
+    "original": "Mumbai Departure"
+  },
+  {
+    "key": "text__t0047",
+    "type": "text",
+    "label": "Pune Departure",
+    "original": "Pune Departure"
+  },
+  {
+    "key": "text__t0048",
+    "type": "text",
+    "label": "GRADE:",
+    "original": "GRADE:"
+  },
+  {
+    "key": "text__t0049",
+    "type": "text",
+    "label": "All Grades",
+    "original": "All Grades"
+  },
+  {
+    "key": "text__t0050",
+    "type": "text",
+    "label": "Beginner / Easy",
+    "original": "Beginner / Easy"
+  },
+  {
+    "key": "text__t0051",
+    "type": "text",
+    "label": "Moderate",
+    "original": "Moderate"
+  },
+  {
+    "key": "text__t0052",
+    "type": "text",
+    "label": "Endurance / Alpine",
+    "original": "Endurance / Alpine"
+  },
+  {
+    "key": "text__t0053",
+    "type": "text",
+    "label": "02 // EXPEDITION ETHOS & ARCHITECTURE",
+    "original": "02 // EXPEDITION ETHOS & ARCHITECTURE"
+  },
+  {
+    "key": "text__t0054",
+    "type": "text",
+    "label": "Why Striders Choose the Road Less Crowded.",
+    "original": "Why Striders Choose the Road Less Crowded."
+  },
+  {
+    "key": "text__t0055",
+    "type": "text",
+    "label": "01 / SAFETY & LEADERSHIP",
+    "original": "01 / SAFETY & LEADERSHIP"
+  },
+  {
+    "key": "text__t0056",
+    "type": "text",
+    "label": "1:8 Certified Wilderness Lead Ratio",
+    "original": "1:8 Certified Wilderness Lead Ratio"
+  },
+  {
+    "key": "text__t0057",
+    "type": "text",
+    "label": "Every departure is led by NIM/HMI certified mountaineers and wilderness first-responders equipped wi",
+    "original": "Every departure is led by NIM/HMI certified mountaineers and wilderness first-responders equipped with technical rope gear, pulse oximeters, and satellite/radio comms on remote ridges."
+  },
+  {
+    "key": "text__t0058",
+    "type": "text",
+    "label": "• WFR FIRST-AID CERTIFIED",
+    "original": "• WFR FIRST-AID CERTIFIED"
+  },
+  {
+    "key": "text__t0059",
+    "type": "text",
+    "label": "• UIAA RATED BELAY GEAR",
+    "original": "• UIAA RATED BELAY GEAR"
+  },
+  {
+    "key": "text__t0060",
+    "type": "text",
+    "label": "• ZERO-RUSH PACING",
+    "original": "• ZERO-RUSH PACING"
+  },
+  {
+    "key": "text__t0061",
+    "type": "text",
+    "label": "02 / INTIMATE SCALE",
+    "original": "02 / INTIMATE SCALE"
+  },
+  {
+    "key": "text__t0062",
+    "type": "text",
+    "label": "Strictly Capped at 16 Striders",
+    "original": "Strictly Capped at 16 Striders"
+  },
+  {
+    "key": "text__t0063",
+    "type": "text",
+    "label": "No megaphones or 60-person cattle-herding lines. Small batches protect fragile Sahyadri ecosystems a",
+    "original": "No megaphones or 60-person cattle-herding lines. Small batches protect fragile Sahyadri ecosystems and foster genuine camaraderie around the campfire."
+  },
+  {
+    "key": "text__t0064",
+    "type": "text",
+    "label": "AVERAGE GROUP SIZE",
+    "original": "AVERAGE GROUP SIZE"
+  },
+  {
+    "key": "text__t0065",
+    "type": "text",
+    "label": "12 – 16 Explorers",
+    "original": "12 – 16 Explorers"
+  },
+  {
+    "key": "text__t0066",
+    "type": "text",
+    "label": "BOUTIQUE",
+    "original": "BOUTIQUE"
+  },
+  {
+    "key": "text__t0067",
+    "type": "text",
+    "label": "03 / ECOLOGICAL STEWARDSHIP",
+    "original": "03 / ECOLOGICAL STEWARDSHIP"
+  },
+  {
+    "key": "text__t0068",
+    "type": "text",
+    "label": "Leave-No-Trace Basecamps",
+    "original": "Leave-No-Trace Basecamps"
+  },
+  {
+    "key": "text__t0069",
+    "type": "text",
+    "label": "We pack out 100% of trail waste, eliminate single-use plastics at basecamps, and partner directly wi",
+    "original": "We pack out 100% of trail waste, eliminate single-use plastics at basecamps, and partner directly with indigenous Sahyadri homestays and local guides."
+  },
+  {
+    "key": "text__t0070",
+    "type": "text",
+    "label": "100% LOCAL VILLAGE CULINARY SOURCING",
+    "original": "100% LOCAL VILLAGE CULINARY SOURCING"
+  },
+  {
+    "key": "text__t0071",
+    "type": "text",
+    "label": "04 / PRIVATE & CORPORATE CAMPAIGNS",
+    "original": "04 / PRIVATE & CORPORATE CAMPAIGNS"
+  },
+  {
+    "key": "text__t0072",
+    "type": "text",
+    "label": "Bespoke Offsites & Private Trail Chapters",
+    "original": "Bespoke Offsites & Private Trail Chapters"
+  },
+  {
+    "key": "text__t0073",
+    "type": "text",
+    "label": "Tailored leadership treks, college expeditions, and private family weekend escapes with custom dates",
+    "original": "Tailored leadership treks, college expeditions, and private family weekend escapes with custom dates, private AC coaches, and curated campsite dining."
+  },
+  {
+    "key": "text__t0074",
+    "type": "text",
+    "label": "Configure Custom Trip",
+    "original": "Configure Custom Trip"
+  },
+  {
+    "key": "text__t0075",
+    "type": "text",
+    "label": "↗",
+    "original": "↗"
+  },
+  {
+    "key": "text__t0076",
+    "type": "text",
+    "label": "03 // INSTANT EXPEDITION ESTIMATOR",
+    "original": "03 // INSTANT EXPEDITION ESTIMATOR"
+  },
+  {
+    "key": "text__t0077",
+    "type": "text",
+    "label": "Craft Your Private Departure.",
+    "original": "Craft Your Private Departure."
+  },
+  {
+    "key": "text__t0078",
+    "type": "text",
+    "label": "Configure your group format, departure hub, and headcount to receive an instant per-strider estimate",
+    "original": "Configure your group format, departure hub, and headcount to receive an instant per-strider estimate and request a detailed route proposal from our Mumbai/Pune desk."
+  },
+  {
+    "key": "text__t0079",
+    "type": "text",
+    "label": "ESTIMATED TARIFF RANGE",
+    "original": "ESTIMATED TARIFF RANGE"
+  },
+  {
+    "key": "text__t0080",
+    "type": "text",
+    "label": "WEEKEND JOIN-IN",
+    "original": "WEEKEND JOIN-IN"
+  },
+  {
+    "key": "text__t0081",
+    "type": "text",
+    "label": "₹1,499 – ₹2,199",
+    "original": "₹1,499 – ₹2,199"
+  },
+  {
+    "key": "text__t0082",
+    "type": "text",
+    "label": "/ strider",
+    "original": "/ strider"
+  },
+  {
+    "key": "text__t0083",
+    "type": "text",
+    "label": "Includes round-trip AC transport, certified trek leads, meals & permits.",
+    "original": "Includes round-trip AC transport, certified trek leads, meals & permits."
+  },
+  {
+    "key": "text__t0084",
+    "type": "text",
+    "label": "1. EXPEDITION FORMAT",
+    "original": "1. EXPEDITION FORMAT"
+  },
+  {
+    "key": "text__t0085",
+    "type": "text",
+    "label": "Weekend Join-In",
+    "original": "Weekend Join-In"
+  },
+  {
+    "key": "text__t0086",
+    "type": "text",
+    "label": "Private Group",
+    "original": "Private Group"
+  },
+  {
+    "key": "text__t0087",
+    "type": "text",
+    "label": "Corporate Offsite",
+    "original": "Corporate Offsite"
+  },
+  {
+    "key": "text__t0088",
+    "type": "text",
+    "label": "College / Youth",
+    "original": "College / Youth"
+  },
+  {
+    "key": "text__t0089",
+    "type": "text",
+    "label": "2. DEPARTURE HUB",
+    "original": "2. DEPARTURE HUB"
+  },
+  {
+    "key": "text__t0090",
+    "type": "text",
+    "label": "Mumbai (Borivali–Panvel)",
+    "original": "Mumbai (Borivali–Panvel)"
+  },
+  {
+    "key": "text__t0091",
+    "type": "text",
+    "label": "Pune (FC Rd–Wakad)",
+    "original": "Pune (FC Rd–Wakad)"
+  },
+  {
+    "key": "text__t0092",
+    "type": "text",
+    "label": "Dual Hub (Mumbai + Pune)",
+    "original": "Dual Hub (Mumbai + Pune)"
+  },
+  {
+    "key": "text__t0093",
+    "type": "text",
+    "label": "3. GROUP SIZE",
+    "original": "3. GROUP SIZE"
+  },
+  {
+    "key": "text__t0094",
+    "type": "text",
+    "label": "1 – 4 Striders",
+    "original": "1 – 4 Striders"
+  },
+  {
+    "key": "text__t0095",
+    "type": "text",
+    "label": "5 – 12 Striders",
+    "original": "5 – 12 Striders"
+  },
+  {
+    "key": "text__t0096",
+    "type": "text",
+    "label": "13 – 25 Striders",
+    "original": "13 – 25 Striders"
+  },
+  {
+    "key": "text__t0097",
+    "type": "text",
+    "label": "25+ Striders (Custom Coach)",
+    "original": "25+ Striders (Custom Coach)"
+  },
+  {
+    "key": "text__t0098",
+    "type": "text",
+    "label": "4. TARGET DATE",
+    "original": "4. TARGET DATE"
+  },
+  {
+    "key": "text__t0099",
+    "type": "text",
+    "label": "YOUR NAME *",
+    "original": "YOUR NAME *"
+  },
+  {
+    "key": "text__t0100",
+    "type": "text",
+    "label": "WHATSAPP / PHONE *",
+    "original": "WHATSAPP / PHONE *"
+  },
+  {
+    "key": "text__t0101",
+    "type": "text",
+    "label": "DISPATCH DESK RESPONDS WITHIN 2 HOURS",
+    "original": "DISPATCH DESK RESPONDS WITHIN 2 HOURS"
+  },
+  {
+    "key": "text__t0102",
+    "type": "text",
+    "label": "Request Expedition Proposal ↗",
+    "original": "Request Expedition Proposal ↗"
+  },
+  {
+    "key": "text__t0103",
+    "type": "text",
+    "label": "✓",
+    "original": "✓"
+  },
+  {
+    "key": "text__t0104",
+    "type": "text",
+    "label": "Expedition Brief Logged",
+    "original": "Expedition Brief Logged"
+  },
+  {
+    "key": "text__t0105",
+    "type": "text",
+    "label": "Our lead route architect for Mumbai & Pune is preparing your custom itinerary and tariff sheet. Expe",
+    "original": "Our lead route architect for Mumbai & Pune is preparing your custom itinerary and tariff sheet. Expect a WhatsApp dispatch shortly."
+  },
+  {
+    "key": "text__t0106",
+    "type": "text",
+    "label": "Configure another route",
+    "original": "Configure another route"
+  },
+  {
+    "key": "text__t0107",
+    "type": "text",
+    "label": "“Leave the ordinary. Find your wild.”",
+    "original": "“Leave the ordinary. Find your wild.”"
+  },
+  {
+    "key": "text__t0108",
+    "type": "text",
+    "label": "MUMBAI · PUNE · SAHYADRI RANGES · INDIAN HIMALAYAS",
+    "original": "MUMBAI · PUNE · SAHYADRI RANGES · INDIAN HIMALAYAS"
+  },
+  {
+    "key": "text__t0109",
+    "type": "text",
+    "label": "MUMBAI BASECAMP",
+    "original": "MUMBAI BASECAMP"
+  },
+  {
+    "key": "text__t0110",
+    "type": "text",
+    "label": "Pickups: Borivali National Park · Andheri WEH · Sion · Chembur · Vashi · Panvel McDonald's",
+    "original": "Pickups: Borivali National Park · Andheri WEH · Sion · Chembur · Vashi · Panvel McDonald's"
+  },
+  {
+    "key": "text__t0111",
+    "type": "text",
+    "label": "19.0760° N, 72.8777° E",
+    "original": "19.0760° N, 72.8777° E"
+  },
+  {
+    "key": "text__t0112",
+    "type": "text",
+    "label": "PUNE BASECAMP",
+    "original": "PUNE BASECAMP"
+  },
+  {
+    "key": "text__t0113",
+    "type": "text",
+    "label": "Pickups: Fergusson College Main Gate · Wakad Bridge · Nashik Phata · Hinjewadi Phase 1",
+    "original": "Pickups: Fergusson College Main Gate · Wakad Bridge · Nashik Phata · Hinjewadi Phase 1"
+  },
+  {
+    "key": "text__t0114",
+    "type": "text",
+    "label": "18.5204° N, 73.8567° E",
+    "original": "18.5204° N, 73.8567° E"
+  },
+  {
+    "key": "text__t0115",
+    "type": "text",
+    "label": "EXPEDITION DESK",
+    "original": "EXPEDITION DESK"
+  },
+  {
+    "key": "text__t0116",
+    "type": "text",
+    "label": "dispatch@terrastriders.in",
+    "original": "dispatch@terrastriders.in"
+  },
+  {
+    "key": "text__t0117",
+    "type": "text",
+    "label": "+91 98204 71920 (09:00 – 21:00 IST)",
+    "original": "+91 98204 71920 (09:00 – 21:00 IST)"
+  },
+  {
+    "key": "text__t0118",
+    "type": "text",
+    "label": "Schedule a Call / Quote",
+    "original": "Schedule a Call / Quote"
+  },
+  {
+    "key": "text__t0119",
+    "type": "text",
+    "label": "↗",
+    "original": "↗"
+  },
+  {
+    "key": "text__t0120",
+    "type": "text",
+    "label": "TRAIL DISPATCH",
+    "original": "TRAIL DISPATCH"
+  },
+  {
+    "key": "text__t0121",
+    "type": "text",
+    "label": "Monthly departure calendars, monsoon trail alerts & early-bird batch slots.",
+    "original": "Monthly departure calendars, monsoon trail alerts & early-bird batch slots."
+  },
+  {
+    "key": "text__t0122",
+    "type": "text",
+    "label": "Join",
+    "original": "Join"
+  },
+  {
+    "key": "text__t0123",
+    "type": "text",
+    "label": "✓ Subscribed to TerraStriders Trail Dispatch.",
+    "original": "✓ Subscribed to TerraStriders Trail Dispatch."
+  },
+  {
+    "key": "text__t0124",
+    "type": "text",
+    "label": "© 2026 TERRASTRIDERS EXPEDITIONS. ALL RIGHTS RESERVED.",
+    "original": "© 2026 TERRASTRIDERS EXPEDITIONS. ALL RIGHTS RESERVED."
+  },
+  {
+    "key": "text__t0125",
+    "type": "text",
+    "label": "SAFETY PROTOCOL",
+    "original": "SAFETY PROTOCOL"
+  },
+  {
+    "key": "text__t0126",
+    "type": "text",
+    "label": "LEAVE NO TRACE",
+    "original": "LEAVE NO TRACE"
+  },
+  {
+    "key": "text__t0127",
+    "type": "text",
+    "label": "PRIVATE CHARTERS",
+    "original": "PRIVATE CHARTERS"
+  },
+  {
+    "key": "text__t0128",
+    "type": "text",
+    "label": "✕",
+    "original": "✕"
+  },
+  {
+    "key": "text__t0129",
+    "type": "text",
+    "label": "✕",
+    "original": "✕"
+  },
+  {
+    "key": "text__t0130",
+    "type": "text",
+    "label": "CUSTOM EXPEDITION DESK",
+    "original": "CUSTOM EXPEDITION DESK"
+  },
+  {
+    "key": "text__t0131",
+    "type": "text",
+    "label": "Plan Your Expedition",
+    "original": "Plan Your Expedition"
+  },
+  {
+    "key": "text__t0132",
+    "type": "text",
+    "label": "Receive the complete route dossier, pickup schedule, and batch availability on WhatsApp.",
+    "original": "Receive the complete route dossier, pickup schedule, and batch availability on WhatsApp."
+  },
+  {
+    "key": "text__t0133",
+    "type": "text",
+    "label": "Full Name *",
+    "original": "Full Name *"
+  },
+  {
+    "key": "text__t0134",
+    "type": "text",
+    "label": "WhatsApp Number *",
+    "original": "WhatsApp Number *"
+  },
+  {
+    "key": "text__t0135",
+    "type": "text",
+    "label": "Departure Hub",
+    "original": "Departure Hub"
+  },
+  {
+    "key": "text__t0136",
+    "type": "text",
+    "label": "Mumbai",
+    "original": "Mumbai"
+  },
+  {
+    "key": "text__t0137",
+    "type": "text",
+    "label": "Pune",
+    "original": "Pune"
+  },
+  {
+    "key": "text__t0138",
+    "type": "text",
+    "label": "Self-Drive to Base",
+    "original": "Self-Drive to Base"
+  },
+  {
+    "key": "text__t0139",
+    "type": "text",
+    "label": "Striders Count",
+    "original": "Striders Count"
+  },
+  {
+    "key": "text__t0140",
+    "type": "text",
+    "label": "1 – 2 Striders",
+    "original": "1 – 2 Striders"
+  },
+  {
+    "key": "text__t0141",
+    "type": "text",
+    "label": "3 – 6 Striders",
+    "original": "3 – 6 Striders"
+  },
+  {
+    "key": "text__t0142",
+    "type": "text",
+    "label": "7 – 16 Striders (Private)",
+    "original": "7 – 16 Striders (Private)"
+  },
+  {
+    "key": "text__t0143",
+    "type": "text",
+    "label": "16+ Corporate / College",
+    "original": "16+ Corporate / College"
+  },
+  {
+    "key": "text__t0144",
+    "type": "text",
+    "label": "Preferred Expedition",
+    "original": "Preferred Expedition"
+  },
+  {
+    "key": "text__t0145",
+    "type": "text",
+    "label": "Send Expedition Request ↗",
+    "original": "Send Expedition Request ↗"
+  },
+  {
+    "key": "text__t0146",
+    "type": "text",
+    "label": "✓",
+    "original": "✓"
+  },
+  {
+    "key": "text__t0147",
+    "type": "text",
+    "label": "Request Dispatched",
+    "original": "Request Dispatched"
+  },
+  {
+    "key": "text__t0148",
+    "type": "text",
+    "label": "Thank you for choosing",
+    "original": "Thank you for choosing"
+  },
+  {
+    "key": "text__t0149",
+    "type": "text",
+    "label": "TerraStriders",
+    "original": "TerraStriders"
+  },
+  {
+    "key": "text__t0150",
+    "type": "text",
+    "label": ". Our trail lead will message your itinerary & payment link shortly.",
+    "original": ". Our trail lead will message your itinerary & payment link shortly."
+  },
+  {
+    "key": "text__t0151",
+    "type": "text",
+    "label": "Return to Expeditions",
+    "original": "Return to Expeditions"
+  },
+  {
+    "key": "image__i0001",
+    "type": "image",
+    "label": "High altitude mountain ridge shrouded in golden dawn mist",
+    "original": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=2200&q=85"
+  }
+]

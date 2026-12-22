@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+terrastriders.db
+.env
+static/uploads/*
+!static/uploads/.gitkeep
