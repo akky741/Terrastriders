@@ -1,0 +1,1457 @@
+<span data-ts-text="t0001">html</span>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title><span data-ts-text="t0002">TerraStriders | Stride Beyond Boundaries — Curated Treks &amp; Alpine Expeditions</span></title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Editorial & Telemetry Typography -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600;1,700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Oswald:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              DEFAULT: '#111411',
+              card: '#181C18',
+              elevated: '#202620',
+            },
+            parchment: {
+              DEFAULT: '#F4F1EA',
+              warm: '#EAE4D7',
+              card: '#FAF8F4',
+            },
+            gold: {
+              DEFAULT: '#D4AF6A',
+              light: '#E8C782',
+              dark: '#A88442',
+            },
+            olive: {
+              DEFAULT: '#8FA668',
+              dark: '#6F854B',
+              muted: '#2A3324',
+            },
+            ember: {
+              DEFAULT: '#C95B2B',
+              hover: '#B04B1F',
+            },
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+            crest: ['Oswald', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    /* Subtle Topographic Contour Pattern */
+    .topo-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 40 C 45 20, 65 70, 110 50 C 145 35, 160 15, 180 30 M0 95 C 50 75, 80 125, 130 100 C 155 88, 168 75, 180 85 M0 150 C 40 135, 95 170, 140 145 C 160 134, 172 130, 180 138' fill='none' stroke='%23D4AF6A' stroke-opacity='0.07' stroke-width='1'/%3E%3C/svg%3E");
+    }
+
+    .topo-pattern-light {
+      background-image: url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 40 C 45 20, 65 70, 110 50 C 145 35, 160 15, 180 30 M0 95 C 50 75, 80 125, 130 100 C 155 88, 168 75, 180 85 M0 150 C 40 135, 95 170, 140 145 C 160 134, 172 130, 180 138' fill='none' stroke='%23181C18' stroke-opacity='0.045' stroke-width='1'/%3E%3C/svg%3E");
+    }
+
+    /* Animated Elevation Sparkline Draw */
+    @keyframes drawLine {
+      from { stroke-dashoffset: 420; }
+      to { stroke-dashoffset: 0; }
+    }
+    .animate-sparkline {
+      stroke-dasharray: 420;
+      stroke-dashoffset: 0;
+      animation: drawLine 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Vertical Edge Coordinates */
+    .vertical-telemetry {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #111411;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #333B32;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF6A;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-parchment font-sans antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden">
+<!-- Reusable SVG Definitions for Exact Circular TerraStriders Crest (image_a04ff9.jpg) -->
+<svg aria-hidden="true" class="hidden" height="0" width="0">
+<defs>
+<lineargradient id="tsGoldGrad" x1="15%" x2="85%" y1="10%" y2="90%">
+<stop offset="0%" stop-color="#B98B42"></stop>
+<stop offset="40%" stop-color="#E8C782"></stop>
+<stop offset="70%" stop-color="#F6DFAA"></stop>
+<stop offset="100%" stop-color="#A67934"></stop>
+</lineargradient>
+<lineargradient id="tsOliveGrad" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#7B9355"></stop>
+<stop offset="50%" stop-color="#9DB475"></stop>
+<stop offset="100%" stop-color="#799153"></stop>
+</lineargradient>
+<lineargradient id="tsPeakSunlit" x1="20%" x2="65%" y1="15%" y2="85%">
+<stop offset="0%" stop-color="#FFF5DC"></stop>
+<stop offset="45%" stop-color="#E8C782"></stop>
+<stop offset="100%" stop-color="#A67934"></stop>
+</lineargradient>
+<lineargradient id="tsPeakShadow" x1="45%" x2="90%" y1="20%" y2="90%">
+<stop offset="0%" stop-color="#6E6659"></stop>
+<stop offset="55%" stop-color="#353632"></stop>
+<stop offset="100%" stop-color="#1A1D1A"></stop>
+</lineargradient>
+<path d="M 56,226 A 144,144 0 0,0 344,226" id="tsBottomArc"></path>
+<clippath id="tsInnerCircleClip">
+<circle cx="200" cy="200" r="172"></circle>
+</clippath>
+<!-- Nexa Rust Distressed Brush Edge & Grain Texture Filter -->
+<filter height="116%" id="nexaRustDistress" width="116%" x="-8%" y="-8%">
+<feturbulence basefrequency="0.16 0.42" numoctaves="3" result="rustNoise" seed="11" type="fractalNoise"></feturbulence>
+<fedisplacementmap in="SourceGraphic" in2="rustNoise" result="roughened" scale="3.4" xchannelselector="R" ychannelselector="G"></fedisplacementmap>
+<feturbulence basefrequency="0.65" numoctaves="2" result="speckle" seed="5" type="fractalNoise"></feturbulence>
+<fecolormatrix in="speckle" result="grainAlpha" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.65"></fecolormatrix>
+<fecomposite in="roughened" in2="grainAlpha" operator="in"></fecomposite>
+</filter>
+<!-- Reusable Exact Circular Mountain Crest Symbol -->
+<symbol id="tsCrestEmblem" viewbox="0 0 400 400">
+<circle cx="200" cy="200" fill="#141714" r="196"></circle>
+<circle cx="200" cy="200" fill="none" r="189" stroke="url(#tsGoldGrad)" stroke-width="6"></circle>
+<circle cx="200" cy="200" fill="none" r="180" stroke="#8FA668" stroke-width="2.6"></circle>
+<g clip-path="url(#tsInnerCircleClip)">
+<rect fill="#171A17" height="202" width="360" x="20" y="20"></rect>
+<path d="M 94,218 A 116,116 0 0,1 286,106 A 104,104 0 0,0 112,218 Z" fill="url(#tsGoldGrad)"></path>
+<path d="M 66,220 A 136,136 0 0,1 334,220" fill="none" stroke="url(#tsGoldGrad)" stroke-width="4"></path>
+<path d="M 75,220 A 127,127 0 0,1 325,220" fill="none" stroke="#8FA668" stroke-width="2"></path>
+<path d="M 102,146 L 138,146 M 112,138 Q 124,130 134,138 Q 144,132 152,139" fill="none" stroke="url(#tsGoldGrad)" stroke-linecap="round" stroke-width="2.2"></path>
+<path d="M 244,134 Q 258,122 272,132 Q 285,126 296,135 L 314,135 M 274,154 Q 292,148 308,154" fill="none" stroke="url(#tsGoldGrad)" stroke-linecap="round" stroke-width="2.2"></path>
+<polygon fill="url(#tsPeakSunlit)" points="104,222 154,162 174,142 197,96 205,118 194,152 204,178 188,222"></polygon>
+<polygon fill="#232622" opacity="0.7" points="148,176 176,154 166,184 142,196"></polygon>
+<polygon fill="#323530" opacity="0.8" points="170,192 192,175 186,208 164,214"></polygon>
+<polygon fill="url(#tsPeakShadow)" points="197,96 226,122 264,168 308,214 296,222 188,222 204,178 194,152 205,118"></polygon>
+<polygon fill="#F5DFB0" points="197,96 218,116 212,136 202,120"></polygon>
+<polygon fill="#D4AF6A" opacity="0.85" points="224,138 254,172 242,178 218,152"></polygon>
+<polygon fill="#E8C782" opacity="0.8" points="256,182 292,216 266,216 246,194"></polygon>
+<g fill="#8FA668">
+<polygon points="48,222 64,154 80,222"></polygon>
+<polygon points="44,202 64,168 84,202"></polygon>
+<polygon points="74,222 89,166 104,222"></polygon>
+<polygon points="98,222 110,184 122,222"></polygon>
+<polygon points="118,222 128,196 138,222"></polygon>
+<polygon points="136,222 144,204 152,222"></polygon>
+<polygon points="168,222 174,208 180,222"></polygon>
+<polygon points="212,222 218,208 224,222"></polygon>
+<polygon points="228,222 235,204 242,222"></polygon>
+<polygon points="246,222 256,196 266,222"></polygon>
+<polygon points="266,222 278,184 290,222"></polygon>
+<polygon points="292,222 308,166 324,222"></polygon>
+<polygon points="320,222 337,152 354,222"></polygon>
+<polygon points="316,200 337,166 358,200"></polygon>
+</g>
+<rect fill="#141714" height="160" width="360" x="20" y="221"></rect>
+<line opacity="0.6" stroke="#8FA668" stroke-width="1.5" x1="28" x2="372" y1="221" y2="221"></line>
+<text fill="url(#tsGoldGrad)" font-family="'Oswald', sans-serif" font-size="60" font-weight="700" letter-spacing="5" text-anchor="middle" transform="skewX(-4) translate(16,0)" x="200" y="274">TERRA</text>
+<g fill="#D4AF6A" transform="translate(310, 232) scale(0.9)">
+<rect height="11" rx="2" transform="rotate(-15 2 8)" width="6" x="2" y="8"></rect>
+<circle cx="12" cy="4" r="3.4"></circle>
+<path d="M10 9 L14 16 L19 15 M11 16 L8 25 M13 17 L18 24" stroke="#D4AF6A" stroke-linecap="round" stroke-width="2.8"></path>
+<line stroke="#D4AF6A" stroke-width="1.8" x1="20" x2="20" y1="9" y2="26"></line>
+</g>
+<text fill="url(#tsOliveGrad)" font-family="'Oswald', sans-serif" font-size="52" font-weight="700" letter-spacing="3.5" text-anchor="middle" transform="skewX(-5) translate(22,0)" x="200" y="326">STRIDERS</text>
+<g fill="#8FA668" transform="translate(106, 266) scale(0.85)">
+<rect height="10" rx="2" width="6" x="2" y="7"></rect>
+<circle cx="11" cy="4" r="3.2"></circle>
+<path d="M9 8 L11 16 L7 25 M10 16 L15 25 M10 11 L16 14" stroke="#8FA668" stroke-linecap="round" stroke-width="2.6"></path>
+<line stroke="#8FA668" stroke-width="1.6" x1="17" x2="16" y1="8" y2="25"></line>
+</g>
+<g fill="#8FA668" transform="translate(201, 294) scale(0.7)">
+<rect height="10" rx="2" width="6" x="2" y="7"></rect>
+<circle cx="11" cy="4" r="3.2"></circle>
+<path d="M9 8 L11 16 L7 25 M10 16 L15 25 M10 11 L16 14" stroke="#8FA668" stroke-linecap="round" stroke-width="2.6"></path>
+<line stroke="#8FA668" stroke-width="1.6" x1="17" x2="16" y1="8" y2="25"></line>
+</g>
+<g fill="#8FA668" transform="translate(274, 267) scale(0.85)">
+<rect height="10" rx="2" width="6" x="2" y="7"></rect>
+<circle cx="11" cy="4" r="3.2"></circle>
+<path d="M9 8 L11 16 L7 25 M10 16 L15 25 M10 11 L16 14" stroke="#8FA668" stroke-linecap="round" stroke-width="2.6"></path>
+<line stroke="#8FA668" stroke-width="1.6" x1="17" x2="16" y1="8" y2="25"></line>
+</g>
+<text fill="url(#tsGoldGrad)" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="2.6">
+<textpath href="#tsBottomArc" startoffset="50%" text-anchor="middle">STRIDE BEYOND BOUNDARIES.</textpath>
+</text>
+<path d="M 105,346 A 126,126 0 0,0 295,346" fill="none" stroke="#8FA668" stroke-linecap="round" stroke-width="1.8"></path>
+</g>
+</symbol>
+<!-- Bespoke Nexa Rust-Inspired 'TERRA STRIDERS' Wordmark (Every Letter Hand-Crafted with Wilderness Art) -->
+<symbol id="tsNexaRustWordmark" viewbox="0 0 650 156">
+<!-- ==================== TOP ROW: T - E - R - R - A (Distressed Metallic Gold) ==================== -->
+<g fill="url(#tsGoldGrad)" filter="url(#nexaRustDistress)">
+<!-- 1. 'T' — Pine tree growing on left crossbar + rocky summit notch on right -->
+<path d="M 52,20 L 116,20 L 114,34 L 92,34 L 86,74 L 70,74 L 76,34 L 50,34 Z"></path>
+<!-- Pine tree silhouette perched on top-left of T -->
+<polygon points="56,20 62,7 68,20"></polygon>
+<polygon points="54,15 62,3 70,15"></polygon>
+<!-- Rocky ridge notch on top-right of T -->
+<polygon points="99,20 106,12 113,20"></polygon>
+<!-- 2. 'E' — Jagged alpine mountain ridge peaks carved along the horizontal bars -->
+<path d="M 134,20 L 188,20 L 186,33 L 148,33 L 146,41 L 180,41 L 178,53 L 144,53 L 142,61 L 184,61 L 182,74 L 126,74 Z"></path>
+<!-- Mountain twin peaks crowning the top bar of E -->
+<polygon points="148,20 157,8 165,17 173,10 181,20"></polygon>
+<!-- 3. 'R' (1st) — Winding switchback trail path carved up the stem & bowl -->
+<path d="M 206,20 L 244,20 C 260,20 267,29 265,41 C 263,50 256,55 247,57 L 260,74 L 242,74 L 231,58 L 217,58 L 214,74 L 198,74 Z M 221,32 L 219,46 L 239,46 C 245,46 249,43 250,39 C 251,35 248,32 241,32 Z" fill-rule="evenodd"></path>
+<!-- Switchback trail cutout along the left stem of R -->
+<path d="M 204,68 L 212,62 L 205,55 L 213,48 L 207,40" fill="none" stroke="#111411" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"></path>
+<!-- 4. 'R' (2nd) — A-frame expedition tent & campfire silhouette nestled beside the leg -->
+<path d="M 284,20 L 322,20 C 338,20 345,29 343,41 C 341,50 334,55 325,57 L 338,74 L 320,74 L 309,58 L 295,58 L 292,74 L 276,74 Z M 299,32 L 297,46 L 317,46 C 323,46 327,43 328,39 C 329,35 326,32 319,32 Z" fill-rule="evenodd"></path>
+<!-- Mini A-frame tent perched atop R bowl -->
+<polygon points="294,20 304,8 314,20"></polygon>
+<polygon fill="#111411" points="304,13 301,20 307,20"></polygon>
+<!-- 5. 'A' — Towering jagged mountain peak forming the A, snow ridge detail, and a hiker climbing the right slope! -->
+<path d="M 388,12 L 424,74 L 406,74 L 399,61 L 372,61 L 363,74 L 346,74 Z M 387,32 L 378,49 L 394,49 Z" fill-rule="evenodd"></path>
+<!-- Jagged snow-ridge facet carved into the mountain 'A' -->
+<polygon fill="#111411" opacity="0.65" points="388,18 395,31 389,36 396,45 385,43 383,31"></polygon>
+<!-- Hiker with backpack & trekking pole climbing up the right slope of 'A' -->
+<g transform="translate(411, 38)">
+<rect height="9.5" rx="2" transform="rotate(-18 0 6)" width="5.5" x="0" y="6"></rect>
+<circle cx="9.5" cy="3" r="3.1"></circle>
+<path d="M 8,7 L 11,13 L 16,12 M 8,14 L 5,22 M 10,14 L 15,21" stroke="url(#tsGoldGrad)" stroke-linecap="round" stroke-width="2.5"></path>
+<line stroke="url(#tsGoldGrad)" stroke-width="1.6" x1="17" x2="17" y1="6" y2="23"></line>
+</g>
+</g>
+<!-- ==================== BOTTOM ROW: S - T - R - I - D - E - R - S (Distressed Sage Olive) ==================== -->
+<g fill="url(#tsOliveGrad)" filter="url(#nexaRustDistress)">
+<!-- 6. 'S' (1st) — Winding river / canyon contour running through the curves -->
+<path d="M 66,96 C 54,96 48,101 47,107 C 46,113 53,115 63,118 C 76,121 84,125 82,136 C 80,146 69,151 54,151 C 42,151 34,147 30,142 L 38,132 C 43,136 49,139 56,139 C 63,139 67,137 68,133 C 68,129 63,127 53,125 C 40,122 32,118 34,107 C 36,96 46,89 63,89 C 73,89 81,92 86,96 L 78,105 C 74,100 70,96 66,96 Z"></path>
+<!-- River contour line etched through S -->
+<path d="M 41,106 Q 58,102 64,113 T 72,135" fill="none" stroke="#111411" stroke-linecap="round" stroke-width="1.8"></path>
+<!-- 7. 'T' — Hiker with backpack & trekking pole striding across the top bar -->
+<path d="M 98,90 L 152,90 L 150,103 L 131,103 L 124,150 L 109,150 L 116,103 L 96,103 Z"></path>
+<!-- Hiker striding atop left crossbar of 'T' -->
+<g transform="translate(101, 69)">
+<rect height="9" rx="1.8" width="5.2" x="1" y="6"></rect>
+<circle cx="9.2" cy="3.2" r="2.9"></circle>
+<path d="M 7.5,7 L 9,14 L 5.5,21 M 8.5,14 L 13,21 M 8.5,10 L 14,12.5" stroke="url(#tsOliveGrad)" stroke-linecap="round" stroke-width="2.4"></path>
+<line stroke="url(#tsOliveGrad)" stroke-width="1.5" x1="14.5" x2="14" y1="6.5" y2="21.5"></line>
+</g>
+<!-- 8. 'R' (1st in STRIDERS) — Compass North-Star notch on the upper loop -->
+<path d="M 168,90 L 204,90 C 219,90 226,99 224,111 C 222,120 215,125 206,127 L 219,150 L 202,150 L 191,128 L 178,128 L 175,150 L 160,150 Z M 182,102 L 180,116 L 199,116 C 205,116 208,113 209,109 C 210,105 207,102 201,102 Z" fill-rule="evenodd"></path>
+<!-- North Star / Compass glint crowning R -->
+<polygon points="214,80 216,86 222,88 216,90 214,96 212,90 206,88 212,86"></polygon>
+<!-- 9. 'I' — Tall evergreen pine tree forming the vertical pillar -->
+<path d="M 243,95 L 258,95 L 251,150 L 236,150 Z"></path>
+<!-- Layered pine boughs crowning the 'I' -->
+<polygon points="237,104 252,79 264,104"></polygon>
+<polygon points="239,95 252,74 263,95"></polygon>
+<!-- 10. 'D' — Detailed hiker with backpack & trekking pole standing/striding INSIDE the 'D' counter! -->
+<path d="M 281,90 L 311,90 C 333,90 345,103 342,121 C 339,139 324,150 302,150 L 273,150 Z M 295,103 L 289,137 L 304,137 C 317,137 325,130 327,120 C 328,110 322,103 309,103 Z" fill-rule="evenodd"></path>
+<!-- Hiker inside the D counter -->
+<g transform="translate(300, 113) scale(0.92)">
+<rect height="9" rx="1.8" width="5.2" x="1" y="6"></rect>
+<circle cx="9.2" cy="3.2" r="2.9"></circle>
+<path d="M 7.5,7 L 9,14 L 5.5,21 M 8.5,14 L 13,21 M 8.5,10 L 14,12.5" stroke="url(#tsOliveGrad)" stroke-linecap="round" stroke-width="2.4"></path>
+<line stroke="url(#tsOliveGrad)" stroke-width="1.5" x1="14.5" x2="14" y1="6.5" y2="21.5"></line>
+</g>
+<!-- 11. 'E' — Layered topographic contour steps & summit ridge along the bars -->
+<path d="M 362,90 L 412,90 L 410,102 L 375,102 L 373,113 L 404,113 L 402,125 L 371,125 L 369,137 L 408,137 L 406,150 L 354,150 Z"></path>
+<!-- Ridge peak on top bar of E -->
+<polygon points="376,90 385,80 394,90"></polygon>
+<!-- 12. 'R' (2nd in STRIDERS) — Hiker with trekking pole striding along the top of the R! -->
+<path d="M 430,90 L 466,90 C 481,90 488,99 486,111 C 484,120 477,125 468,127 L 481,150 L 464,150 L 453,128 L 440,128 L 437,150 L 422,150 Z M 444,102 L 442,116 L 461,116 C 467,116 470,113 471,109 C 472,105 469,102 463,102 Z" fill-rule="evenodd"></path>
+<!-- Hiker striding on top of R -->
+<g transform="translate(445, 69)">
+<rect height="9" rx="1.8" width="5.2" x="1" y="6"></rect>
+<circle cx="9.2" cy="3.2" r="2.9"></circle>
+<path d="M 7.5,7 L 9,14 L 5.5,21 M 8.5,14 L 13,21 M 8.5,10 L 14,12.5" stroke="url(#tsOliveGrad)" stroke-linecap="round" stroke-width="2.4"></path>
+<line stroke="url(#tsOliveGrad)" stroke-width="1.5" x1="14.5" x2="14" y1="6.5" y2="21.5"></line>
+</g>
+<!-- 13. 'S' (2nd) — Twin mountain peaks & crescent arc woven into the top curve -->
+<path d="M 532,96 C 520,96 514,101 513,107 C 512,113 519,115 529,118 C 542,121 550,125 548,136 C 546,146 535,151 520,151 C 508,151 500,147 496,142 L 504,132 C 509,136 515,139 522,139 C 529,139 533,137 534,133 C 534,129 529,127 519,125 C 506,122 498,118 500,107 C 502,96 512,89 529,89 C 539,89 547,92 552,96 L 544,105 C 540,100 536,96 532,96 Z"></path>
+<!-- Twin miniature peaks crowning the final 'S' -->
+<polygon points="516,90 524,79 531,87 537,81 543,90"></polygon>
+</g>
+</symbol>
+</defs>
+</svg>
+<!-- ==================== 1. REPLACED CLEAN UPPER BAR WITH MAIN EMBLEM + BESPOKE NEXA RUST WORDMARK ==================== -->
+<header class="sticky top-0 z-40 w-full bg-obsidian/95 backdrop-blur-xl border-b border-gold/25 shadow-[0_8px_32px_rgba(0,0,0,0.55)]">
+<div class="max-w-[1400px] mx-auto px-4 sm:px-8 h-20 sm:h-24 flex items-center justify-between gap-4">
+<!-- Left: Exact Circular Crest Emblem + Custom Letter-by-Letter Nexa Rust 'TERRA STRIDERS' Lockup -->
+<a aria-label="TerraStriders Home" class="flex items-center gap-2.5 sm:gap-3.5 group focus:outline-none shrink-0" href="#home">
+<!-- Main Circular Mountain Crest Logo -->
+<div class="w-14 h-14 sm:w-[70px] sm:h-[70px] shrink-0 transition-transform duration-300 group-hover:scale-105">
+<svg class="w-full h-full drop-shadow-[0_4px_14px_rgba(212,175,106,0.22)]">
+<use href="#tsCrestEmblem"></use>
+</svg>
+</div>
+<!-- Custom Nexa Rust Stacked Wordmark (Every Letter Has Unique Mountain/Hiker Art) -->
+<div class="w-44 sm:w-64 md:w-72 h-12 sm:h-16 shrink-0">
+<svg aria-label="TERRA STRIDERS" class="w-full h-full overflow-visible" role="img">
+<use href="#tsNexaRustWordmark"></use>
+</svg>
+</div>
+</a>
+<!-- Center: Crisp Upper Bar Navigation Links (Matching Reference Layout Structure) -->
+<nav class="hidden xl:flex items-center gap-7 text-[13.5px] font-medium text-parchment/85">
+<a class="relative py-1 text-gold font-semibold after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[1.5px] after:bg-gold" href="#home"><span data-ts-text="t0003">
+          Home
+        </span></a>
+<a class="py-1 hover:text-gold transition-colors" href="#explorer" onclick="setFilter('terrain', 'fort')"><span data-ts-text="t0004">
+          Weekend Treks
+        </span></a>
+<a class="py-1 hover:text-gold transition-colors" href="#explorer" onclick="setFilter('terrain', 'camp')"><span data-ts-text="t0005">
+          Weekend Trips
+        </span></a>
+<a class="py-1 hover:text-gold transition-colors" href="#configurator"><span data-ts-text="t0006">
+          Campaigns
+        </span></a>
+<a class="py-1 hover:text-gold transition-colors" href="#explorer" onclick="resetAllFilters()"><span data-ts-text="t0007">
+          Destinations
+        </span></a>
+<a class="py-1 hover:text-gold transition-colors" href="#basecamps"><span data-ts-text="t0008">
+          Contact Us
+        </span></a>
+</nav>
+<!-- Right: Signature Terracotta/Gold 'Get me a quote ↗' Pill Button + Mobile Drawer Toggle -->
+<div class="flex items-center gap-2.5 sm:gap-3">
+<button class="inline-flex items-center gap-2 bg-ember hover:bg-ember-hover text-white border border-gold/30 text-xs sm:text-[13.5px] font-semibold px-4 sm:px-6 py-2.5 sm:py-3 rounded-full shadow-[0_6px_22px_rgba(201,91,43,0.35)] transition-all duration-200 cursor-pointer shrink-0" onclick="openQuoteModal()">
+<span><span data-ts-text="t0009">Get me a quote</span></span>
+<span class="text-xs"><span data-ts-text="t0010">↗</span></span>
+</button>
+<button aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-full border border-gold/30 text-parchment hover:border-gold hover:text-gold transition-colors" onclick="toggleMobileDrawer()">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+</div>
+<!-- Responsive Mobile / Tablet Drawer -->
+<div class="hidden xl:hidden bg-obsidian-card border-t border-gold/20 px-6 py-5 shadow-2xl" id="mobileDrawer">
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm font-medium text-parchment/85">
+<a class="py-2 text-gold font-semibold" href="#home" onclick="toggleMobileDrawer()"><span data-ts-text="t0011">Home</span></a>
+<a class="py-2 hover:text-gold" href="#explorer" onclick="setFilter('terrain', 'fort'); toggleMobileDrawer()"><span data-ts-text="t0012">Weekend Treks</span></a>
+<a class="py-2 hover:text-gold" href="#explorer" onclick="setFilter('terrain', 'camp'); toggleMobileDrawer()"><span data-ts-text="t0013">Weekend Trips</span></a>
+<a class="py-2 hover:text-gold" href="#configurator" onclick="toggleMobileDrawer()"><span data-ts-text="t0014">Campaigns</span></a>
+<a class="py-2 hover:text-gold" href="#explorer" onclick="resetAllFilters(); toggleMobileDrawer()"><span data-ts-text="t0015">Destinations</span></a>
+<a class="py-2 hover:text-gold" href="#basecamps" onclick="toggleMobileDrawer()"><span data-ts-text="t0016">Contact Us</span></a>
+</div>
+</div>
+</header>
+<!-- ==================== 2. ASYMMETRIC SPLIT-HORIZON HERO WITH LIVE TELEMETRY ==================== -->
+<section class="relative min-h-[calc(100vh-5.5rem)] flex items-center py-16 lg:py-20 overflow-hidden bg-obsidian" id="home">
+<!-- Moody High-Altitude Alpine / Sahyadri Backdrop -->
+<img alt="High altitude mountain ridge shrouded in golden dawn mist" class="absolute inset-0 w-full h-full object-cover object-center scale-105 opacity-60" data-ts-image="i0001" onerror="this.src='https://placehold.co/1920x1080/111411/D4AF6A?text=TerraStriders+Alpine+Expedition'" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&amp;fit=crop&amp;w=2200&amp;q=85"/>
+<!-- Multi-Layered Vignette & Topographic Texture -->
+<div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/80 to-obsidian/45"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/65"></div>
+<div class="absolute inset-0 topo-pattern pointer-events-none"></div>
+<!-- Main Asymmetric Split Grid -->
+<div class="relative z-10 max-w-[1360px] w-full mx-auto px-6 sm:px-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+<!-- LEFT COLUMN (7 Cols): Editorial Narrative & Action Triggers -->
+<div class="lg:col-span-7 space-y-7">
+<!-- Coordinate Telemetry Badge -->
+<div class="inline-flex items-center gap-3 bg-obsidian-card/85 backdrop-blur-md border border-gold/30 rounded-full px-4 py-1.5">
+<span class="w-2 h-2 rounded-full bg-olive animate-pulse"></span>
+<span class="font-mono text-[11px] sm:text-xs tracking-[0.18em] text-gold uppercase"><span data-ts-text="t0017">
+              WEEKENDS MADE WILDER · SAHYADRIS &amp; BEYOND
+            </span></span>
+</div>
+<!-- Dramatic Editorial Display Headline -->
+<h1 class="font-serif text-parchment leading-[1.02] tracking-tight">
+<span class="block font-bold text-5xl sm:text-7xl xl:text-[82px]"><span data-ts-text="t0018">
+              Leave the ordinary.
+            </span></span>
+<span class="block italic font-semibold text-5xl sm:text-7xl xl:text-[82px] text-gold-light mt-1"><span data-ts-text="t0019">
+              Find your wild.
+            </span></span>
+</h1>
+<!-- Curated Subtitle -->
+<p class="text-parchment/80 text-base sm:text-lg font-normal leading-relaxed max-w-xl"><span data-ts-text="t0020">
+            Bespoke fort ascents, canyon rappelling camps, and high-altitude crossings curated for discerning striders departing every weekend from </span><span class="text-parchment font-medium"><span data-ts-text="t0021">Mumbai &amp; Pune</span></span><span data-ts-text="t0022">.
+          </span></p>
+<!-- Primary & Secondary Pill CTAs -->
+<div class="flex flex-wrap items-center gap-4 pt-1">
+<a class="inline-flex items-center gap-2.5 bg-gold hover:bg-gold-light text-obsidian font-semibold text-sm sm:text-[15px] px-7 py-3.5 rounded-full shadow-[0_8px_28px_rgba(212,175,106,0.28)] transition-all duration-200" href="#explorer">
+<span><span data-ts-text="t0023">Explore Expeditions</span></span>
+<span class="text-xs"><span data-ts-text="t0024">↗</span></span>
+</a>
+<button class="inline-flex items-center justify-center bg-parchment/10 hover:bg-parchment/15 backdrop-blur-md border border-parchment/30 text-parchment font-medium text-sm sm:text-[15px] px-7 py-3.5 rounded-full transition-all duration-200 cursor-pointer" onclick="openQuoteModal()"><span data-ts-text="t0025">
+              Get a Custom Quote
+            </span></button>
+</div>
+<!-- Departure Coordinates Strip -->
+<div class="pt-4 border-t border-parchment/10 flex flex-wrap items-center gap-x-8 gap-y-3 font-mono text-xs text-parchment/65">
+<div class="flex items-center gap-2">
+<span class="text-gold"><span data-ts-text="t0026">19.0760° N</span></span>
+<span><span data-ts-text="t0027">MUMBAI HUBS</span></span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-olive"><span data-ts-text="t0028">18.5204° N</span></span>
+<span><span data-ts-text="t0029">PUNE HUBS</span></span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-ember"><span data-ts-text="t0030">MAX 16</span></span>
+<span><span data-ts-text="t0031">STRIDERS / BATCH</span></span>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN (5 Cols): Interactive Live Trail Telemetry & Field Instrument Card -->
+<div class="lg:col-span-5">
+<div class="bg-obsidian-card/85 backdrop-blur-xl border border-gold/30 rounded-3xl p-6 sm:p-7 shadow-[0_24px_60px_rgba(0,0,0,0.65)] relative overflow-hidden">
+<!-- Top Instrument Header -->
+<div class="flex items-center justify-between pb-4 border-b border-parchment/10">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-ember"></span>
+<span class="font-mono text-[11px] uppercase tracking-widest text-parchment/70"><span data-ts-text="t0032">
+                  LIVE TRAIL TELEMETRY // 2026
+                </span></span>
+</div>
+<span class="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-olive/20 text-olive border border-olive/30" id="telemetryBatchTag"><span data-ts-text="t0033">
+                NEXT: SAT 22:30 IST
+              </span></span>
+</div>
+<!-- Route Switcher Pills -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 my-4 bg-obsidian/80 p-1.5 rounded-2xl border border-parchment/10" id="telemetrySelector">
+<!-- Populated dynamically via JS -->
+</div>
+<!-- Active Route Telemetry Readout -->
+<div class="space-y-5" id="telemetryDisplay">
+<!-- Populated dynamically via JS -->
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Vertical Coordinate Strip on Far Right -->
+<div class="hidden xl:flex items-center justify-center absolute right-5 bottom-16 z-10 select-none">
+<span class="vertical-telemetry font-mono text-[10px] tracking-[0.34em] uppercase text-gold/55"><span data-ts-text="t0034">
+        19°32'28"N 73°42'33"E · SAHYADRI CREST LINE
+      </span></span>
+</div>
+</section>
+<!-- ==================== 3. TRAIL FINDER & ELEVATION EXPLORER (Warm Parchment Section) ==================== -->
+<section class="py-24 bg-parchment text-obsidian topo-pattern-light relative" id="explorer">
+<div class="max-w-[1360px] mx-auto px-6 sm:px-10">
+<!-- Section Heading & Editorial Intro -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+<div>
+<span class="font-mono text-xs uppercase tracking-[0.22em] text-ember font-semibold block mb-2"><span data-ts-text="t0035">
+            01 // ROUTE DOSSIERS &amp; ELEVATION PROFILES
+          </span></span>
+<h2 class="font-serif text-4xl sm:text-5xl font-bold text-obsidian leading-tight"><span data-ts-text="t0036">
+            Trail Finder &amp; Elevation Explorer
+          </span></h2>
+</div>
+<p class="text-obsidian/70 text-sm sm:text-base max-w-md leading-relaxed"><span data-ts-text="t0037">
+          Filter upcoming small-group departures by pickup hub, terrain archetype, or technical grade. Inspect full elevation profiles and gear manifests before reserving.
+        </span></p>
+</div>
+<!-- Multi-Dimensional Filter Control Bar -->
+<div class="bg-parchment-card border border-obsidian/10 rounded-2xl p-4 sm:p-5 mb-10 shadow-2xs flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<!-- Terrain Filter Pills -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-mono text-[11px] uppercase tracking-wider text-obsidian/50 mr-1"><span data-ts-text="t0038">TERRAIN:</span></span>
+<button class="terrain-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-obsidian text-parchment transition-all cursor-pointer" data-filter-terrain="all" onclick="setFilter('terrain', 'all')"><span data-ts-text="t0039">
+            All Routes
+          </span></button>
+<button class="terrain-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-parchment hover:bg-obsidian/10 text-obsidian/80 transition-all cursor-pointer" data-filter-terrain="fort" onclick="setFilter('terrain', 'fort')"><span data-ts-text="t0040">
+            Fort &amp; Ridge Treks
+          </span></button>
+<button class="terrain-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-parchment hover:bg-obsidian/10 text-obsidian/80 transition-all cursor-pointer" data-filter-terrain="canyon" onclick="setFilter('terrain', 'canyon')"><span data-ts-text="t0041">
+            Valley &amp; Canyon
+          </span></button>
+<button class="terrain-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-parchment hover:bg-obsidian/10 text-obsidian/80 transition-all cursor-pointer" data-filter-terrain="camp" onclick="setFilter('terrain', 'camp')"><span data-ts-text="t0042">
+            Lakeside &amp; Forest Camps
+          </span></button>
+<button class="terrain-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-parchment hover:bg-obsidian/10 text-obsidian/80 transition-all cursor-pointer" data-filter-terrain="alpine" onclick="setFilter('terrain', 'alpine')"><span data-ts-text="t0043">
+            High-Altitude Expeditions
+          </span></button>
+</div>
+<!-- Hub & Difficulty Dropdowns -->
+<div class="flex flex-wrap items-center gap-3">
+<div class="flex items-center gap-2">
+<label class="font-mono text-[11px] uppercase text-obsidian/50" for="hubFilter"><span data-ts-text="t0044">HUB:</span></label>
+<select class="bg-parchment border border-obsidian/15 rounded-full px-3.5 py-1.5 text-xs font-semibold text-obsidian focus:outline-none focus:border-ember cursor-pointer" id="hubFilter" onchange="setFilter('hub', this.value)">
+<option value="all"><span data-ts-text="t0045">Mumbai &amp; Pune</span></option>
+<option value="Mumbai"><span data-ts-text="t0046">Mumbai Departure</span></option>
+<option value="Pune"><span data-ts-text="t0047">Pune Departure</span></option>
+</select>
+</div>
+<div class="flex items-center gap-2">
+<label class="font-mono text-[11px] uppercase text-obsidian/50" for="diffFilter"><span data-ts-text="t0048">GRADE:</span></label>
+<select class="bg-parchment border border-obsidian/15 rounded-full px-3.5 py-1.5 text-xs font-semibold text-obsidian focus:outline-none focus:border-ember cursor-pointer" id="diffFilter" onchange="setFilter('difficulty', this.value)">
+<option value="all"><span data-ts-text="t0049">All Grades</span></option>
+<option value="Beginner"><span data-ts-text="t0050">Beginner / Easy</span></option>
+<option value="Moderate"><span data-ts-text="t0051">Moderate</span></option>
+<option value="Endurance"><span data-ts-text="t0052">Endurance / Alpine</span></option>
+</select>
+</div>
+</div>
+</div>
+<!-- Expedition Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="expeditionGrid">
+<!-- Rendered dynamically by JS -->
+</div>
+</div>
+</section>
+<!-- ==================== 4. THE TERRASTRIDERS STANDARD — EDITORIAL BENTO GRID ==================== -->
+<section class="py-24 bg-obsidian text-parchment topo-pattern relative overflow-hidden border-t border-gold/15" id="standard">
+<div class="max-w-[1360px] mx-auto px-6 sm:px-10 relative z-10">
+<!-- Header -->
+<div class="max-w-2xl mb-14">
+<span class="font-mono text-xs uppercase tracking-[0.22em] text-gold block mb-2"><span data-ts-text="t0053">
+          02 // EXPEDITION ETHOS &amp; ARCHITECTURE
+        </span></span>
+<h2 class="font-serif text-4xl sm:text-5xl font-bold text-parchment leading-tight"><span data-ts-text="t0054">
+          Why Striders Choose the Road Less Crowded.
+        </span></h2>
+</div>
+<!-- Asymmetric Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Bento Card 1 (7 Cols): Certified Wilderness Leads -->
+<div class="md:col-span-7 bg-obsidian-card border border-gold/20 rounded-3xl p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden group">
+<div class="relative z-10 max-w-lg">
+<span class="font-mono text-xs text-olive uppercase tracking-widest"><span data-ts-text="t0055">01 / SAFETY &amp; LEADERSHIP</span></span>
+<h3 class="font-serif text-3xl font-bold text-parchment mt-2 mb-3"><span data-ts-text="t0056">
+              1:8 Certified Wilderness Lead Ratio
+            </span></h3>
+<p class="text-parchment/75 text-sm sm:text-base leading-relaxed"><span data-ts-text="t0057">
+              Every departure is led by NIM/HMI certified mountaineers and wilderness first-responders equipped with technical rope gear, pulse oximeters, and satellite/radio comms on remote ridges.
+            </span></p>
+</div>
+<div class="relative z-10 mt-8 pt-6 border-t border-parchment/10 flex flex-wrap gap-6 font-mono text-xs text-gold">
+<span><span data-ts-text="t0058">• WFR FIRST-AID CERTIFIED</span></span>
+<span><span data-ts-text="t0059">• UIAA RATED BELAY GEAR</span></span>
+<span><span data-ts-text="t0060">• ZERO-RUSH PACING</span></span>
+</div>
+<!-- Decorative Crest Watermark -->
+<svg class="w-48 h-48 absolute -right-8 -bottom-8 text-gold/5 pointer-events-none" viewbox="0 0 200 200">
+<circle cx="100" cy="100" fill="none" r="90" stroke="currentColor" stroke-width="4"></circle>
+<polygon fill="currentColor" points="40,140 100,45 160,140"></polygon>
+</svg>
+</div>
+<!-- Bento Card 2 (5 Cols): Curated Small Batches -->
+<div class="md:col-span-5 bg-obsidian-card border border-olive/30 rounded-3xl p-8 sm:p-10 flex flex-col justify-between">
+<div>
+<span class="font-mono text-xs text-gold uppercase tracking-widest"><span data-ts-text="t0061">02 / INTIMATE SCALE</span></span>
+<h3 class="font-serif text-3xl font-bold text-parchment mt-2 mb-3"><span data-ts-text="t0062">
+              Strictly Capped at 16 Striders
+            </span></h3>
+<p class="text-parchment/75 text-sm sm:text-base leading-relaxed"><span data-ts-text="t0063">
+              No megaphones or 60-person cattle-herding lines. Small batches protect fragile Sahyadri ecosystems and foster genuine camaraderie around the campfire.
+            </span></p>
+</div>
+<div class="mt-8 bg-obsidian/70 border border-parchment/10 rounded-2xl p-4 flex items-center justify-between">
+<div>
+<span class="font-mono text-[11px] text-parchment/50 block"><span data-ts-text="t0064">AVERAGE GROUP SIZE</span></span>
+<span class="font-serif text-2xl font-bold text-olive"><span data-ts-text="t0065">12 – 16 Explorers</span></span>
+</div>
+<span class="font-mono text-xs px-3 py-1 rounded-full bg-gold/15 text-gold border border-gold/30"><span data-ts-text="t0066">
+              BOUTIQUE
+            </span></span>
+</div>
+</div>
+<!-- Bento Card 3 (5 Cols): Leave No Trace -->
+<div class="md:col-span-5 bg-obsidian-card border border-parchment/15 rounded-3xl p-8 sm:p-10 flex flex-col justify-between">
+<div>
+<span class="font-mono text-xs text-ember uppercase tracking-widest"><span data-ts-text="t0067">03 / ECOLOGICAL STEWARDSHIP</span></span>
+<h3 class="font-serif text-3xl font-bold text-parchment mt-2 mb-3"><span data-ts-text="t0068">
+              Leave-No-Trace Basecamps
+            </span></h3>
+<p class="text-parchment/75 text-sm sm:text-base leading-relaxed"><span data-ts-text="t0069">
+              We pack out 100% of trail waste, eliminate single-use plastics at basecamps, and partner directly with indigenous Sahyadri homestays and local guides.
+            </span></p>
+</div>
+<div class="mt-6 font-mono text-xs text-parchment/60"><span data-ts-text="t0070">
+            100% LOCAL VILLAGE CULINARY SOURCING
+          </span></div>
+</div>
+<!-- Bento Card 4 (7 Cols): Bespoke Campaigns & Corporate Retreats -->
+<div class="md:col-span-7 bg-gradient-to-br from-olive-muted via-obsidian-card to-obsidian-card border border-gold/25 rounded-3xl p-8 sm:p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+<div class="space-y-3 max-w-md">
+<span class="font-mono text-xs text-gold uppercase tracking-widest"><span data-ts-text="t0071">04 / PRIVATE &amp; CORPORATE CAMPAIGNS</span></span>
+<h3 class="font-serif text-3xl font-bold text-parchment"><span data-ts-text="t0072">
+              Bespoke Offsites &amp; Private Trail Chapters
+            </span></h3>
+<p class="text-parchment/80 text-sm leading-relaxed"><span data-ts-text="t0073">
+              Tailored leadership treks, college expeditions, and private family weekend escapes with custom dates, private AC coaches, and curated campsite dining.
+            </span></p>
+</div>
+<a class="shrink-0 inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full transition-colors" href="#configurator">
+<span><span data-ts-text="t0074">Configure Custom Trip</span></span>
+<span><span data-ts-text="t0075">↗</span></span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== 5. INTERACTIVE CUSTOM QUOTE & EXPEDITION BUILDER ==================== -->
+<section class="py-24 bg-parchment text-obsidian topo-pattern-light border-t border-obsidian/10" id="configurator">
+<div class="max-w-[1360px] mx-auto px-6 sm:px-10">
+<div class="bg-obsidian text-parchment rounded-[2rem] border border-gold/30 p-7 sm:p-12 lg:p-14 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<!-- Left Pitch -->
+<div class="lg:col-span-5 space-y-5">
+<span class="font-mono text-xs uppercase tracking-[0.22em] text-gold"><span data-ts-text="t0076">
+            03 // INSTANT EXPEDITION ESTIMATOR
+          </span></span>
+<h2 class="font-serif text-4xl sm:text-5xl font-bold leading-tight"><span data-ts-text="t0077">
+            Craft Your Private Departure.
+          </span></h2>
+<p class="text-parchment/75 text-sm sm:text-base leading-relaxed"><span data-ts-text="t0078">
+            Configure your group format, departure hub, and headcount to receive an instant per-strider estimate and request a detailed route proposal from our Mumbai/Pune desk.
+          </span></p>
+<!-- Live Dynamic Price Readout Box -->
+<div class="bg-obsidian-card border border-gold/30 rounded-2xl p-5 space-y-2">
+<div class="flex items-center justify-between font-mono text-xs text-parchment/60">
+<span><span data-ts-text="t0079">ESTIMATED TARIFF RANGE</span></span>
+<span class="text-olive" id="estFormatBadge"><span data-ts-text="t0080">WEEKEND JOIN-IN</span></span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-serif text-3xl sm:text-4xl font-bold text-gold" id="estimatedPriceRange"><span data-ts-text="t0081">
+                ₹1,499 – ₹2,199
+              </span></span>
+<span class="font-mono text-xs text-parchment/60"><span data-ts-text="t0082">/ strider</span></span>
+</div>
+<p class="font-mono text-[11px] text-parchment/55"><span data-ts-text="t0083">
+              Includes round-trip AC transport, certified trek leads, meals &amp; permits.
+            </span></p>
+</div>
+</div>
+<!-- Right Interactive Form -->
+<div class="lg:col-span-7 bg-obsidian-card border border-parchment/10 rounded-3xl p-6 sm:p-8">
+<form class="space-y-5" id="inlineQuoteForm" onsubmit="submitInlineQuote(event)">
+<!-- Group Format Selector -->
+<div>
+<label class="block font-mono text-[11px] uppercase tracking-wider text-parchment/65 mb-2"><span data-ts-text="t0084">
+                1. EXPEDITION FORMAT
+              </span></label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<button class="format-pill active-format px-3 py-2.5 rounded-xl border border-gold bg-gold/15 text-gold text-xs font-semibold text-center cursor-pointer transition-all" onclick="selectQuoteFormat('Weekend Join-In', '₹1,499 – ₹2,199')" type="button"><span data-ts-text="t0085">
+                  Weekend Join-In
+                </span></button>
+<button class="format-pill px-3 py-2.5 rounded-xl border border-parchment/15 bg-obsidian text-parchment/75 hover:border-gold/50 text-xs font-medium text-center cursor-pointer transition-all" onclick="selectQuoteFormat('Private Friends/Family', '₹2,499 – ₹3,499')" type="button"><span data-ts-text="t0086">
+                  Private Group
+                </span></button>
+<button class="format-pill px-3 py-2.5 rounded-xl border border-parchment/15 bg-obsidian text-parchment/75 hover:border-gold/50 text-xs font-medium text-center cursor-pointer transition-all" onclick="selectQuoteFormat('Corporate Offsite', '₹3,200 – ₹5,500')" type="button"><span data-ts-text="t0087">
+                  Corporate Offsite
+                </span></button>
+<button class="format-pill px-3 py-2.5 rounded-xl border border-parchment/15 bg-obsidian text-parchment/75 hover:border-gold/50 text-xs font-medium text-center cursor-pointer transition-all" onclick="selectQuoteFormat('School / College', '₹1,350 – ₹2,200')" type="button"><span data-ts-text="t0088">
+                  College / Youth
+                </span></button>
+</div>
+</div>
+<!-- Hub, Headcount & Date -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div>
+<label class="block font-mono text-[11px] uppercase tracking-wider text-parchment/65 mb-1.5"><span data-ts-text="t0089">
+                  2. DEPARTURE HUB
+                </span></label>
+<select class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold" id="inlineHub">
+<option value="Mumbai"><span data-ts-text="t0090">Mumbai (Borivali–Panvel)</span></option>
+<option value="Pune"><span data-ts-text="t0091">Pune (FC Rd–Wakad)</span></option>
+<option value="Both Mumbai &amp; Pune"><span data-ts-text="t0092">Dual Hub (Mumbai + Pune)</span></option>
+</select>
+</div>
+<div>
+<label class="block font-mono text-[11px] uppercase tracking-wider text-parchment/65 mb-1.5"><span data-ts-text="t0093">
+                  3. GROUP SIZE
+                </span></label>
+<select class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold" id="inlineSize" onchange="updateGroupEstimate(this.value)">
+<option value="1-4 Striders"><span data-ts-text="t0094">1 – 4 Striders</span></option>
+<option value="5-12 Striders"><span data-ts-text="t0095">5 – 12 Striders</span></option>
+<option value="13-25 Striders"><span data-ts-text="t0096">13 – 25 Striders</span></option>
+<option value="25+ Striders"><span data-ts-text="t0097">25+ Striders (Custom Coach)</span></option>
+</select>
+</div>
+<div>
+<label class="block font-mono text-[11px] uppercase tracking-wider text-parchment/65 mb-1.5"><span data-ts-text="t0098">
+                  4. TARGET DATE
+                </span></label>
+<input class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold" type="date"/>
+</div>
+</div>
+<!-- Contact Info -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-mono text-[11px] uppercase tracking-wider text-parchment/65 mb-1.5"><span data-ts-text="t0099">
+                  YOUR NAME *
+                </span></label>
+<input class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment placeholder:text-parchment/35 focus:outline-none focus:border-gold" placeholder="e.g. Siddharth Kulkarni" required="" type="text"/>
+</div>
+<div>
+<label class="block font-mono text-[11px] uppercase tracking-wider text-parchment/65 mb-1.5"><span data-ts-text="t0100">
+                  WHATSAPP / PHONE *
+                </span></label>
+<input class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment placeholder:text-parchment/35 focus:outline-none focus:border-gold" placeholder="+91 98XXX XXXXX" required="" type="tel"/>
+</div>
+</div>
+<div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<span class="font-mono text-[11px] text-parchment/55"><span data-ts-text="t0101">
+                DISPATCH DESK RESPONDS WITHIN 2 HOURS
+              </span></span>
+<button class="bg-ember hover:bg-ember-hover text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-lg transition-colors cursor-pointer" type="submit"><span data-ts-text="t0102">
+                Request Expedition Proposal ↗
+              </span></button>
+</div>
+</form>
+<!-- Inline Confirmation Banner -->
+<div class="hidden py-8 text-center space-y-3" id="inlineQuoteSuccess">
+<div class="w-12 h-12 rounded-full bg-olive/20 border border-olive text-olive flex items-center justify-center mx-auto text-xl font-bold"><span data-ts-text="t0103">
+              ✓
+            </span></div>
+<h3 class="font-serif text-3xl font-bold text-gold"><span data-ts-text="t0104">Expedition Brief Logged</span></h3>
+<p class="text-sm text-parchment/80 max-w-md mx-auto leading-relaxed"><span data-ts-text="t0105">
+              Our lead route architect for Mumbai &amp; Pune is preparing your custom itinerary and tariff sheet. Expect a WhatsApp dispatch shortly.
+            </span></p>
+<button class="mt-2 font-mono text-xs text-gold underline hover:text-gold-light cursor-pointer" onclick="resetInlineQuote()"><span data-ts-text="t0106">
+              Configure another route
+            </span></button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== 6. SIGNATURE DARK CREST FOOTER ==================== -->
+<footer class="bg-obsidian text-parchment pt-20 pb-12 border-t border-gold/20 topo-pattern" id="basecamps">
+<div class="max-w-[1360px] mx-auto px-6 sm:px-10">
+<!-- Centered Emblem Crest Showcase -->
+<div class="flex flex-col items-center text-center pb-16 border-b border-parchment/10">
+<div class="w-36 h-36 sm:w-44 sm:h-44 mb-5">
+<svg class="w-full h-full drop-shadow-[0_12px_32px_rgba(0,0,0,0.75)]" viewbox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+<circle cx="200" cy="200" fill="#141714" r="196"></circle>
+<circle cx="200" cy="200" fill="none" r="189" stroke="url(#tsGoldGrad)" stroke-width="5.5"></circle>
+<circle cx="200" cy="200" fill="none" r="180" stroke="#8FA668" stroke-width="2.5"></circle>
+<g clip-path="url(#tsInnerCircleClip)">
+<rect fill="#171A17" height="202" width="360" x="20" y="20"></rect>
+<path d="M 94,218 A 116,116 0 0,1 286,106 A 104,104 0 0,0 112,218 Z" fill="url(#tsGoldGrad)"></path>
+<path d="M 66,220 A 136,136 0 0,1 334,220" fill="none" stroke="url(#tsGoldGrad)" stroke-width="4"></path>
+<path d="M 75,220 A 127,127 0 0,1 325,220" fill="none" stroke="#8FA668" stroke-width="2"></path>
+<path d="M 102,146 L 138,146 M 112,138 Q 124,130 134,138 Q 144,132 152,139" fill="none" stroke="url(#tsGoldGrad)" stroke-linecap="round" stroke-width="2.2"></path>
+<path d="M 244,134 Q 258,122 272,132 Q 285,126 296,135 L 314,135 M 274,154 Q 292,148 308,154" fill="none" stroke="url(#tsGoldGrad)" stroke-linecap="round" stroke-width="2.2"></path>
+<polygon fill="url(#tsPeakSunlit)" points="104,222 154,162 174,142 197,96 205,118 194,152 204,178 188,222"></polygon>
+<polygon fill="#232622" opacity="0.7" points="148,176 176,154 166,184 142,196"></polygon>
+<polygon fill="#323530" opacity="0.8" points="170,192 192,175 186,208 164,214"></polygon>
+<polygon fill="url(#tsPeakShadow)" points="197,96 226,122 264,168 308,214 296,222 188,222 204,178 194,152 205,118"></polygon>
+<polygon fill="#F5DFB0" points="197,96 218,116 212,136 202,120"></polygon>
+<polygon fill="#D4AF6A" opacity="0.85" points="224,138 254,172 242,178 218,152"></polygon>
+<polygon fill="#E8C782" opacity="0.8" points="256,182 292,216 266,216 246,194"></polygon>
+<g fill="#8FA668">
+<polygon points="48,222 64,154 80,222"></polygon>
+<polygon points="44,202 64,168 84,202"></polygon>
+<polygon points="74,222 89,166 104,222"></polygon>
+<polygon points="98,222 110,184 122,222"></polygon>
+<polygon points="118,222 128,196 138,222"></polygon>
+<polygon points="136,222 144,204 152,222"></polygon>
+<polygon points="168,222 174,208 180,222"></polygon>
+<polygon points="212,222 218,208 224,222"></polygon>
+<polygon points="228,222 235,204 242,222"></polygon>
+<polygon points="246,222 256,196 266,222"></polygon>
+<polygon points="266,222 278,184 290,222"></polygon>
+<polygon points="292,222 308,166 324,222"></polygon>
+<polygon points="320,222 337,152 354,222"></polygon>
+<polygon points="316,200 337,166 358,200"></polygon>
+</g>
+<rect fill="#141714" height="160" width="360" x="20" y="221"></rect>
+<line opacity="0.6" stroke="#8FA668" stroke-width="1.5" x1="28" x2="372" y1="221" y2="221"></line>
+<text fill="url(#tsGoldGrad)" font-family="'Oswald', sans-serif" font-size="60" font-weight="700" letter-spacing="5" text-anchor="middle" transform="skewX(-4) translate(16,0)" x="200" y="274">TERRA</text>
+<g fill="#D4AF6A" transform="translate(310, 232) scale(0.9)">
+<rect height="11" rx="2" transform="rotate(-15 2 8)" width="6" x="2" y="8"></rect>
+<circle cx="12" cy="4" r="3.4"></circle>
+<path d="M10 9 L14 16 L19 15 M11 16 L8 25 M13 17 L18 24" stroke="#D4AF6A" stroke-linecap="round" stroke-width="2.8"></path>
+<line stroke="#D4AF6A" stroke-width="1.8" x1="20" x2="20" y1="9" y2="26"></line>
+</g>
+<text fill="url(#tsOliveGrad)" font-family="'Oswald', sans-serif" font-size="52" font-weight="700" letter-spacing="3.5" text-anchor="middle" transform="skewX(-5) translate(22,0)" x="200" y="326">STRIDERS</text>
+<g fill="#8FA668" transform="translate(106, 266) scale(0.85)">
+<rect height="10" rx="2" width="6" x="2" y="7"></rect>
+<circle cx="11" cy="4" r="3.2"></circle>
+<path d="M9 8 L11 16 L7 25 M10 16 L15 25 M10 11 L16 14" stroke="#8FA668" stroke-linecap="round" stroke-width="2.6"></path>
+<line stroke="#8FA668" stroke-width="1.6" x1="17" x2="16" y1="8" y2="25"></line>
+</g>
+<g fill="#8FA668" transform="translate(201, 294) scale(0.7)">
+<rect height="10" rx="2" width="6" x="2" y="7"></rect>
+<circle cx="11" cy="4" r="3.2"></circle>
+<path d="M9 8 L11 16 L7 25 M10 16 L15 25 M10 11 L16 14" stroke="#8FA668" stroke-linecap="round" stroke-width="2.6"></path>
+<line stroke="#8FA668" stroke-width="1.6" x1="17" x2="16" y1="8" y2="25"></line>
+</g>
+<g fill="#8FA668" transform="translate(274, 267) scale(0.85)">
+<rect height="10" rx="2" width="6" x="2" y="7"></rect>
+<circle cx="11" cy="4" r="3.2"></circle>
+<path d="M9 8 L11 16 L7 25 M10 16 L15 25 M10 11 L16 14" stroke="#8FA668" stroke-linecap="round" stroke-width="2.6"></path>
+<line stroke="#8FA668" stroke-width="1.6" x1="17" x2="16" y1="8" y2="25"></line>
+</g>
+<text fill="url(#tsGoldGrad)" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="2.6">
+<textpath href="#tsBottomArc" startoffset="50%" text-anchor="middle">STRIDE BEYOND BOUNDARIES.</textpath>
+</text>
+<path d="M 105,346 A 126,126 0 0,0 295,346" fill="none" stroke="#8FA668" stroke-linecap="round" stroke-width="1.8"></path>
+</g>
+</svg>
+</div>
+<p class="font-serif italic text-2xl sm:text-3xl text-parchment/90 max-w-xl"><span data-ts-text="t0107">
+          “Leave the ordinary. Find your wild.”
+        </span></p>
+<p class="font-mono text-xs text-gold/80 tracking-[0.2em] uppercase mt-2"><span data-ts-text="t0108">
+          MUMBAI · PUNE · SAHYADRI RANGES · INDIAN HIMALAYAS
+        </span></p>
+</div>
+<!-- Footer Columns -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-12 border-b border-parchment/10 text-sm">
+<div class="space-y-2.5">
+<h4 class="font-mono text-xs uppercase tracking-widest text-gold"><span data-ts-text="t0109">MUMBAI BASECAMP</span></h4>
+<p class="text-parchment/75 leading-relaxed"><span data-ts-text="t0110">
+            Pickups: Borivali National Park · Andheri WEH · Sion · Chembur · Vashi · Panvel McDonald's
+          </span></p>
+<p class="font-mono text-xs text-olive"><span data-ts-text="t0111">19.0760° N, 72.8777° E</span></p>
+</div>
+<div class="space-y-2.5">
+<h4 class="font-mono text-xs uppercase tracking-widest text-gold"><span data-ts-text="t0112">PUNE BASECAMP</span></h4>
+<p class="text-parchment/75 leading-relaxed"><span data-ts-text="t0113">
+            Pickups: Fergusson College Main Gate · Wakad Bridge · Nashik Phata · Hinjewadi Phase 1
+          </span></p>
+<p class="font-mono text-xs text-olive"><span data-ts-text="t0114">18.5204° N, 73.8567° E</span></p>
+</div>
+<div class="space-y-2.5">
+<h4 class="font-mono text-xs uppercase tracking-widest text-gold"><span data-ts-text="t0115">EXPEDITION DESK</span></h4>
+<p class="text-parchment/75"><span data-ts-text="t0116">dispatch@terrastriders.in</span></p>
+<p class="text-parchment/75"><span data-ts-text="t0117">+91 98204 71920 (09:00 – 21:00 IST)</span></p>
+<button class="text-ember hover:text-gold font-medium inline-flex items-center gap-1 cursor-pointer" onclick="openQuoteModal()">
+<span><span data-ts-text="t0118">Schedule a Call / Quote</span></span>
+<span><span data-ts-text="t0119">↗</span></span>
+</button>
+</div>
+<div class="space-y-3">
+<h4 class="font-mono text-xs uppercase tracking-widest text-gold"><span data-ts-text="t0120">TRAIL DISPATCH</span></h4>
+<p class="text-xs text-parchment/65"><span data-ts-text="t0121">
+            Monthly departure calendars, monsoon trail alerts &amp; early-bird batch slots.
+          </span></p>
+<form class="flex items-center gap-2" onsubmit="subscribeDispatch(event)">
+<input class="w-full bg-obsidian-card border border-parchment/20 rounded-full px-4 py-2 text-xs text-parchment focus:outline-none focus:border-gold" placeholder="you@domain.com" required="" type="email"/>
+<button class="bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs px-4 py-2 rounded-full shrink-0 cursor-pointer" type="submit"><span data-ts-text="t0122">
+              Join
+            </span></button>
+</form>
+<p class="hidden font-mono text-[11px] text-olive" id="dispatchMsg"><span data-ts-text="t0123">
+            ✓ Subscribed to TerraStriders Trail Dispatch.
+          </span></p>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-parchment/45">
+<span><span data-ts-text="t0124">© 2026 TERRASTRIDERS EXPEDITIONS. ALL RIGHTS RESERVED.</span></span>
+<div class="flex items-center gap-6">
+<a class="hover:text-gold" href="#standard"><span data-ts-text="t0125">SAFETY PROTOCOL</span></a>
+<a class="hover:text-gold" href="#standard"><span data-ts-text="t0126">LEAVE NO TRACE</span></a>
+<a class="hover:text-gold" href="#configurator"><span data-ts-text="t0127">PRIVATE CHARTERS</span></a>
+</div>
+</div>
+</div>
+<div class="flex justify-center pt-8"><a href="/admin/login" class="inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-6 py-3 text-xs font-mono font-bold uppercase tracking-[0.18em] text-gold transition hover:bg-gold hover:text-obsidian focus:outline-none focus:ring-2 focus:ring-gold" aria-label="Admin Login">⚙ Admin Login</a></div></footer>
+<!-- ==================== ROUTE DOSSIER MODAL (Day-by-Day Itinerary + Gear + Elevation) ==================== -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 backdrop-blur-md p-4 overflow-y-auto" id="dossierModal">
+<div class="bg-obsidian-card border border-gold/35 text-parchment rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative my-8">
+<button aria-label="Close Dossier" class="absolute top-5 right-5 w-9 h-9 rounded-full border border-parchment/15 text-parchment/70 hover:text-gold hover:border-gold flex items-center justify-center cursor-pointer" onclick="closeDossierModal()"><span data-ts-text="t0128">
+        ✕
+      </span></button>
+<div id="dossierBody"></div>
+</div>
+</div>
+<!-- ==================== QUICK QUOTE MODAL ==================== -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 backdrop-blur-md p-4" id="quoteModal">
+<div class="bg-obsidian-card border border-gold/35 text-parchment rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+<button aria-label="Close Quote Modal" class="absolute top-5 right-5 w-9 h-9 rounded-full border border-parchment/15 text-parchment/70 hover:text-gold hover:border-gold flex items-center justify-center cursor-pointer" onclick="closeQuoteModal()"><span data-ts-text="t0129">
+        ✕
+      </span></button>
+<div id="modalQuoteFormWrap">
+<span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gold"><span data-ts-text="t0130">CUSTOM EXPEDITION DESK</span></span>
+<h3 class="font-serif text-3xl font-bold text-parchment mt-1"><span data-ts-text="t0131">Plan Your Expedition</span></h3>
+<p class="text-xs sm:text-sm text-parchment/70 mt-1 mb-6"><span data-ts-text="t0132">
+          Receive the complete route dossier, pickup schedule, and batch availability on WhatsApp.
+        </span></p>
+<form class="space-y-4" onsubmit="submitModalQuote(event)">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-mono text-[11px] uppercase text-parchment/65 mb-1"><span data-ts-text="t0133">Full Name *</span></label>
+<input class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold" placeholder="Aarav Deshmukh" required="" type="text"/>
+</div>
+<div>
+<label class="block font-mono text-[11px] uppercase text-parchment/65 mb-1"><span data-ts-text="t0134">WhatsApp Number *</span></label>
+<input class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold" placeholder="+91 98XXX XXXXX" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-mono text-[11px] uppercase text-parchment/65 mb-1"><span data-ts-text="t0135">Departure Hub</span></label>
+<select class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold">
+<option><span data-ts-text="t0136">Mumbai</span></option>
+<option><span data-ts-text="t0137">Pune</span></option>
+<option><span data-ts-text="t0138">Self-Drive to Base</span></option>
+</select>
+</div>
+<div>
+<label class="block font-mono text-[11px] uppercase text-parchment/65 mb-1"><span data-ts-text="t0139">Striders Count</span></label>
+<select class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold">
+<option><span data-ts-text="t0140">1 – 2 Striders</span></option>
+<option><span data-ts-text="t0141">3 – 6 Striders</span></option>
+<option><span data-ts-text="t0142">7 – 16 Striders (Private)</span></option>
+<option><span data-ts-text="t0143">16+ Corporate / College</span></option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-mono text-[11px] uppercase text-parchment/65 mb-1"><span data-ts-text="t0144">Preferred Expedition</span></label>
+<input class="w-full bg-obsidian border border-parchment/20 rounded-xl px-3.5 py-2.5 text-sm text-parchment focus:outline-none focus:border-gold" id="modalRouteInput" placeholder="e.g. Kalsubai Summit Night Trek, Sandhan Valley..." type="text"/>
+</div>
+<button class="w-full bg-gold hover:bg-gold-light text-obsidian font-semibold text-sm py-3.5 rounded-full shadow-lg transition-colors cursor-pointer mt-2" type="submit"><span data-ts-text="t0145">
+            Send Expedition Request ↗
+          </span></button>
+</form>
+</div>
+<div class="hidden text-center py-6 space-y-3" id="modalQuoteSuccessWrap">
+<div class="w-12 h-12 rounded-full bg-olive/20 border border-olive text-olive flex items-center justify-center mx-auto text-xl font-bold"><span data-ts-text="t0146">
+          ✓
+        </span></div>
+<h4 class="font-serif text-3xl font-bold text-gold"><span data-ts-text="t0147">Request Dispatched</span></h4>
+<p class="text-sm text-parchment/80 max-w-sm mx-auto leading-relaxed"><span data-ts-text="t0148">
+          Thank you for choosing </span><strong class="text-parchment"><span data-ts-text="t0149">TerraStriders</span></strong><span data-ts-text="t0150">. Our trail lead will message your itinerary &amp; payment link shortly.
+        </span></p>
+<button class="mt-3 px-6 py-2.5 rounded-full bg-gold text-obsidian text-xs font-semibold hover:bg-gold-light cursor-pointer" onclick="closeQuoteModal()"><span data-ts-text="t0151">
+          Return to Expeditions
+        </span></button>
+</div>
+</div>
+</div>
+<!-- ==================== INTERACTIVE TELEMETRY & EXPEDITION ENGINE ==================== -->
+<script>
+    const expeditions = [
+      {
+        id: 'kalsubai',
+        shortName: 'Kalsubai',
+        title: 'Kalsubai Summit Night Trek',
+        region: 'sahyadri',
+        terrain: 'fort',
+        terrainLabel: 'Fort & Ridge Trek',
+        difficulty: 'Moderate',
+        altitude: '5,400 FT',
+        distance: '6.8 KM',
+        duration: '1N / 1D',
+        hubs: ['Mumbai', 'Pune'],
+        nextDeparture: 'SAT · 22:30 IST',
+        seatsLeft: 4,
+        price: '₹1,499',
+        coordinates: '19°36′01″N 73°42′33″E',
+        sparklinePoints: '0,64 45,58 95,48 145,42 195,24 245,18 280,8 320,38',
+        image: 'https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Scale the highest pinnacle of the Sahyadri range under starlight to witness an unbroken sea of clouds at dawn.',
+        itinerary: [
+          '22:30 IST — Depart Mumbai (Borivali–Panvel) & Pune (FC Rd–Wakad) in private AC coach.',
+          '02:45 IST — Arrive at Bari base village; safety briefing, headlamp check & warm-up.',
+          '05:45 IST — Summit Kalsubai Peak (5,400 ft) via iron ladders for 360° Sahyadri sunrise.',
+          '09:30 IST — Descend to Bari for authentic rural Maharashtrian breakfast; return by 15:30 IST.'
+        ],
+        gear: ['2L Hydration', 'Headlamp / Torch', 'High-Grip Trek Shoes', 'Light Windcheater']
+      },
+      {
+        id: 'harishchandragad',
+        shortName: 'Konkankada',
+        title: 'Harishchandragad Konkankada Ridge',
+        region: 'sahyadri',
+        terrain: 'fort',
+        terrainLabel: 'Fort & Ridge Trek',
+        difficulty: 'Endurance',
+        altitude: '4,670 FT',
+        distance: '11.4 KM',
+        duration: '2D / 1N',
+        hubs: ['Mumbai', 'Pune'],
+        nextDeparture: 'FRI · 23:00 IST',
+        seatsLeft: 3,
+        price: '₹1,899',
+        coordinates: '19°23′20″N 73°46′36″E',
+        sparklinePoints: '0,66 55,60 110,36 165,30 220,12 265,16 320,52',
+        image: 'https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Traverse ancient rock-cut caves and stand on the dramatic concave precipice of Konkankada overlooking the Konkan.',
+        itinerary: [
+          'Day 1 · 06:30 IST — Arrive at Pachnai base, breakfast, and ascend through cloud-forested ridges.',
+          'Day 1 · 16:30 IST — Sunset at Konkankada amphitheater cliff; village dinner & alpine tent stay.',
+          'Day 2 · 06:00 IST — Sunrise trek to Taramati Peak (4,690 ft), Kedareshwar Cave darshan & descent.'
+        ],
+        gear: ['25L Rucksack', 'Sleeping Layer / Fleece', 'Trekking Pole', 'Personal Trail Snacks']
+      },
+      {
+        id: 'sandhan',
+        shortName: 'Sandhan',
+        title: 'Sandhan Valley Rappelling & Camp',
+        region: 'sahyadri',
+        terrain: 'canyon',
+        terrainLabel: 'Valley & Canyon',
+        difficulty: 'Moderate',
+        altitude: '3,800 FT',
+        distance: '8.2 KM',
+        duration: '2D / 1N',
+        hubs: ['Mumbai', 'Pune'],
+        nextDeparture: 'SAT · 05:30 IST',
+        seatsLeft: 5,
+        price: '₹2,299',
+        coordinates: '19°30′45″N 73°41′10″E',
+        sparklinePoints: '0,16 50,24 105,46 165,62 225,58 275,40 320,34',
+        image: 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Descend into Asia’s second-largest canyon between 200-ft basalt walls with technical rope rappelling and canyon camping.',
+        itinerary: [
+          'Day 1 · 10:30 IST — Arrive at Samrad plateau; harness fitting and technical 45-ft rock rappel.',
+          'Day 1 · 17:30 IST — Pitch alpine tents at the valley floor; campfire dinner & Milky Way stargazing.',
+          'Day 2 · 07:30 IST — Ascend out of the gorge via Karoli Ghat route and depart post-lunch.'
+        ],
+        gear: ['Quick-Dry Apparel', 'Closed-Toe Grip Footwear', '2L Water', 'Light Jacket']
+      },
+      {
+        id: 'hampta',
+        shortName: 'Hampta Pass',
+        title: 'Hampta Pass Alpine Crossing',
+        region: 'himalaya',
+        terrain: 'alpine',
+        terrainLabel: 'High-Altitude Expedition',
+        difficulty: 'Endurance',
+        altitude: '14,100 FT',
+        distance: '26.0 KM',
+        duration: '5D / 4N',
+        hubs: ['Mumbai', 'Pune'],
+        nextDeparture: 'NEXT EXPEDITION',
+        seatsLeft: 6,
+        price: '₹11,499',
+        coordinates: '32°14′52″N 77°16′18″E',
+        sparklinePoints: '0,68 60,54 120,42 180,26 235,8 280,32 320,40',
+        image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Cross from lush Kullu pine meadows over a dramatic 14,100-ft snow pass into the stark desert valleys of Lahaul & Chandratal.',
+        itinerary: [
+          'Day 1–2 — Manali acclimatization, Jobra drive & trek through alpine oak forests to Jwara.',
+          'Day 3 — Summit push across Hampta Pass (14,100 ft) with panoramic Indrasan peak views; descend to Shea Goru.',
+          'Day 4–5 — Drive to high-altitude Chandratal Lake (14,000 ft) and return via Atal Tunnel.'
+        ],
+        gear: ['3-Layer Thermal System', 'Ankle-High Snow Boots', 'UV400 Sunglasses', '40L–50L Backpack']
+      },
+      {
+        id: 'bhandardara',
+        shortName: 'Arthur Lake',
+        title: 'Bhandardara Lakeside & Forest Camp',
+        region: 'sahyadri',
+        terrain: 'camp',
+        terrainLabel: 'Lakeside & Forest Camp',
+        difficulty: 'Beginner',
+        altitude: '2,400 FT',
+        distance: '4.0 KM',
+        duration: '2D / 1N',
+        hubs: ['Mumbai', 'Pune'],
+        nextDeparture: 'SAT · 14:00 IST',
+        seatsLeft: 7,
+        price: '₹1,899',
+        coordinates: '19°32′50″N 73°45′12″E',
+        sparklinePoints: '0,52 65,48 130,50 195,44 260,48 320,46',
+        image: 'https://images.unsplash.com/photo-1499678329028-101435549a4e?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Unhurried waterfront canvas tents beside Arthur Lake with guided forest walks, Randha Falls, and acoustic campfire evenings.',
+        itinerary: [
+          'Day 1 · 16:30 IST — Check into private lakeside campsite; sunset kayaking & lakeside tea.',
+          'Day 1 · 20:30 IST — Wood-fired barbecue, acoustic storytelling & telescope stargazing.',
+          'Day 2 · 07:30 IST — Guided birding & forest trail to Amruteshwar Temple and Umbrella Falls.'
+        ],
+        gear: ['Comfortable Walking Shoes', 'Evening Fleece', 'Reusable Bottle', 'Camera / Binoculars']
+      },
+      {
+        id: 'rajmachi',
+        shortName: 'Rajmachi',
+        title: 'Rajmachi Twin Citadels & Kondhane',
+        region: 'sahyadri',
+        terrain: 'fort',
+        terrainLabel: 'Fort & Ridge Trek',
+        difficulty: 'Beginner',
+        altitude: '2,710 FT',
+        distance: '9.5 KM',
+        duration: '1D / 1N',
+        hubs: ['Mumbai', 'Pune'],
+        nextDeparture: 'SUN · 05:00 IST',
+        seatsLeft: 6,
+        price: '₹1,399',
+        coordinates: '18°49′46″N 73°23′44″E',
+        sparklinePoints: '0,64 60,52 120,38 185,22 245,26 320,60',
+        image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Ascend ancient Satavahana trade routes past 2nd-century Buddhist rock-cut caves to Shrivardhan and Manaranjan forts.',
+        itinerary: [
+          '06:30 IST — Assemble at Kondivade base (Karjat side) for hot breakfast & trail briefing.',
+          '09:00 IST — Explore ancient Kondhane caves and climb to Udhewadi plateau.',
+          '11:30 IST — Summit Shrivardhan citadel overlooking Ulhas Valley; rural lunch & descent.'
+        ],
+        gear: ['2L Hydration', 'Trail Shoes', 'Sun Cap', 'Light Rain Shell']
+      }
+    ];
+
+    let activeTelemetryId = 'kalsubai';
+    let filterState = { terrain: 'all', hub: 'all', difficulty: 'all', region: 'all' };
+
+    /* -------- 1. LIVE HERO TELEMETRY CONTROLLER -------- */
+    function renderTelemetryWidget() {
+      const selector = document.getElementById('telemetrySelector');
+      const display = document.getElementById('telemetryDisplay');
+      const batchTag = document.getElementById('telemetryBatchTag');
+
+      const featured = expeditions.slice(0, 4);
+      selector.innerHTML = featured.map(item => {
+        const isActive = item.id === activeTelemetryId;
+        return `
+          <button onclick="switchTelemetry('${item.id}')" class="px-2.5 py-2 rounded-xl font-mono text-[11px] font-semibold transition-all cursor-pointer truncate ${
+            isActive
+              ? 'bg-gold text-obsidian shadow-sm'
+              : 'text-parchment/65 hover:text-parchment hover:bg-parchment/5'
+          }">
+            ${item.shortName}
+          </button>
+        `;
+      }).join('');
+
+      const active = expeditions.find(e => e.id === activeTelemetryId) || expeditions[0];
+      batchTag.textContent = active.nextDeparture;
+
+      display.innerHTML = `
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="font-mono text-[11px] text-olive uppercase tracking-wider">${active.coordinates}</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-parchment mt-0.5 leading-snug">
+              ${active.title}
+            </h3>
+          </div>
+          <span class="shrink-0 font-mono text-xs font-semibold px-3 py-1 rounded-full bg-ember/20 text-ember border border-ember/40">
+            ${active.seatsLeft} SEATS LEFT
+          </span>
+        </div>
+
+        <!-- Elevation Sparkline Box -->
+        <div class="bg-obsidian/90 border border-parchment/10 rounded-2xl p-4">
+          <div class="flex items-center justify-between font-mono text-[10px] text-parchment/55 mb-2">
+            <span>ELEVATION PROFILE // GAIN</span>
+            <span class="text-gold font-semibold">MAX ${active.altitude}</span>
+          </div>
+          <svg viewBox="0 0 320 76" class="w-full h-16 overflow-visible">
+            <defs>
+              <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#D4AF6A" stop-opacity="0.32" />
+                <stop offset="100%" stop-color="#D4AF6A" stop-opacity="0.0" />
+              </linearGradient>
+            </defs>
+            <line x1="0" y1="20" x2="320" y2="20" stroke="#F4F1EA" stroke-opacity="0.07" stroke-dasharray="3 3" />
+            <line x1="0" y1="48" x2="320" y2="48" stroke="#F4F1EA" stroke-opacity="0.07" stroke-dasharray="3 3" />
+            <polygon points="0,76 ${active.sparklinePoints} 320,76" fill="url(#sparkFill)" />
+            <polyline points="${active.sparklinePoints}" fill="none" stroke="#D4AF6A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="animate-sparkline" />
+          </svg>
+        </div>
+
+        <!-- Telemetry Metrics Row -->
+        <div class="grid grid-cols-3 gap-3 font-mono">
+          <div class="bg-obsidian/60 border border-parchment/10 rounded-xl p-3">
+            <span class="text-[10px] text-parchment/50 block">ALTITUDE</span>
+            <span class="text-sm font-semibold text-parchment mt-0.5 block">${active.altitude}</span>
+          </div>
+          <div class="bg-obsidian/60 border border-parchment/10 rounded-xl p-3">
+            <span class="text-[10px] text-parchment/50 block">GRADE</span>
+            <span class="text-sm font-semibold text-olive mt-0.5 block">${active.difficulty}</span>
+          </div>
+          <div class="bg-obsidian/60 border border-parchment/10 rounded-xl p-3">
+            <span class="text-[10px] text-parchment/50 block">TARIFF</span>
+            <span class="text-sm font-semibold text-gold mt-0.5 block">${active.price}</span>
+          </div>
+        </div>
+
+        <!-- Action Row -->
+        <div class="pt-1 flex items-center justify-between gap-3">
+          <button onclick="openDossierModal('${active.id}')" class="flex-1 bg-parchment/10 hover:bg-parchment/15 border border-parchment/20 text-parchment text-xs font-semibold py-3 rounded-full transition-colors cursor-pointer">
+            Inspect Route Dossier
+          </button>
+          <button onclick="openQuoteModal('${active.title}')" class="flex-1 bg-gold hover:bg-gold-light text-obsidian text-xs font-semibold py-3 rounded-full transition-colors cursor-pointer">
+            Reserve Slot ↗
+          </button>
+        </div>
+      `;
+    }
+
+    function switchTelemetry(id) {
+      activeTelemetryId = id;
+      renderTelemetryWidget();
+    }
+
+    /* -------- 2. TRAIL FINDER & EXPLORER GRID -------- */
+    function renderExpeditionGrid() {
+      const grid = document.getElementById('expeditionGrid');
+      const results = expeditions.filter(item => {
+        const matchTerrain = filterState.terrain === 'all' || item.terrain === filterState.terrain;
+        const matchHub = filterState.hub === 'all' || item.hubs.includes(filterState.hub);
+        const matchDiff = filterState.difficulty === 'all' || item.difficulty === filterState.difficulty;
+        const matchRegion = filterState.region === 'all' || item.region === filterState.region;
+        return matchTerrain && matchHub && matchDiff && matchRegion;
+      });
+
+      if (results.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-parchment-card border border-obsidian/10 rounded-3xl p-12 text-center space-y-3">
+            <p class="font-serif text-2xl font-bold text-obsidian">No departures match those exact filters.</p>
+            <p class="text-sm text-obsidian/65">Reset filters or request a private custom departure for your preferred dates.</p>
+            <button onclick="resetAllFilters()" class="mt-2 px-5 py-2.5 rounded-full bg-obsidian text-parchment text-xs font-semibold cursor-pointer">
+              Reset Filters
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = results.map(item => `
+        <article class="group bg-parchment-card border border-obsidian/10 rounded-3xl overflow-hidden shadow-2xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+          <!-- Landscape Image + Telemetry Overlay -->
+          <div class="relative h-60 overflow-hidden bg-obsidian">
+            <img
+              src="${item.image}"
+              onerror="this.src='https://placehold.co/900x600/181C18/D4AF6A?text=${encodeURIComponent(item.title)}'"
+              alt="${item.title}"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/20 to-transparent"></div>
+
+            <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="bg-obsidian/85 backdrop-blur-md text-gold border border-gold/30 font-mono text-[10px] uppercase tracking-wider px-3 py-1 rounded-full">
+                ${item.terrainLabel}
+              </span>
+              <span class="bg-parchment/95 text-obsidian font-mono text-[10px] font-semibold px-2.5 py-1 rounded-full">
+                ${item.difficulty}
+              </span>
+            </div>
+
+            <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-parchment">
+              <div>
+                <span class="font-mono text-[10px] text-gold/90 block">${item.coordinates}</span>
+                <span class="font-mono text-xs text-parchment/85">📍 ${item.hubs.join(' & ')}</span>
+              </div>
+              <span class="font-mono text-[11px] bg-obsidian/75 border border-parchment/15 px-2.5 py-1 rounded-full">
+                ${item.duration}
+              </span>
+            </div>
+          </div>
+
+          <!-- Content & SVG Elevation Strip -->
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-obsidian group-hover:text-ember transition-colors leading-snug">
+                ${item.title}
+              </h3>
+              <p class="text-sm text-obsidian/70 mt-2 leading-relaxed">
+                ${item.summary}
+              </p>
+
+              <!-- Mini Telemetry Ribbon -->
+              <div class="mt-4 pt-3 border-t border-obsidian/10 flex items-center justify-between font-mono text-[11px] text-obsidian/75">
+                <span>ELEV: <strong class="text-obsidian">${item.altitude}</strong></span>
+                <span>DIST: <strong class="text-obsidian">${item.distance}</strong></span>
+                <span class="text-ember font-semibold">${item.seatsLeft} SPOTS</span>
+              </div>
+            </div>
+
+            <!-- Footer Actions -->
+            <div class="mt-6 pt-4 border-t border-obsidian/10 flex items-center justify-between">
+              <div>
+                <span class="font-mono text-[10px] uppercase text-obsidian/50 block">PER STRIDER</span>
+                <span class="font-serif text-2xl font-bold text-obsidian">${item.price}</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="openDossierModal('${item.id}')" class="px-3.5 py-2 rounded-full border border-obsidian/20 hover:border-obsidian text-xs font-semibold text-obsidian transition-colors cursor-pointer">
+                  Dossier
+                </button>
+                <button onclick="openQuoteModal('${item.title}')" class="px-4 py-2 rounded-full bg-obsidian hover:bg-ember text-parchment text-xs font-semibold transition-colors cursor-pointer">
+                  Join Batch ↗
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function setFilter(key, value) {
+      filterState[key] = value;
+      if (key === 'terrain') {
+        filterState.region = 'all';
+        document.querySelectorAll('.terrain-btn').forEach(btn => {
+          const active = btn.getAttribute('data-filter-terrain') === value;
+          btn.className = active
+            ? 'terrain-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-obsidian text-parchment transition-all cursor-pointer'
+            : 'terrain-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-parchment hover:bg-obsidian/10 text-obsidian/80 transition-all cursor-pointer';
+        });
+      }
+      renderExpeditionGrid();
+    }
+
+    function quickFilterRegion(region) {
+      filterState.region = region;
+      filterState.terrain = 'all';
+      renderExpeditionGrid();
+    }
+
+    function resetAllFilters() {
+      filterState = { terrain: 'all', hub: 'all', difficulty: 'all', region: 'all' };
+      document.getElementById('hubFilter').value = 'all';
+      document.getElementById('diffFilter').value = 'all';
+      setFilter('terrain', 'all');
+    }
+
+    /* -------- 3. ROUTE DOSSIER MODAL -------- */
+    function openDossierModal(id) {
+      const item = expeditions.find(e => e.id === id);
+      if (!item) return;
+
+      const body = document.getElementById('dossierBody');
+      body.innerHTML = `
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-gold">${item.terrainLabel}</span>
+          <span class="text-parchment/30">•</span>
+          <span class="font-mono text-[11px] text-olive">${item.coordinates}</span>
+        </div>
+        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-parchment">${item.title}</h3>
+
+        <div class="grid grid-cols-3 gap-3 my-5 font-mono text-xs">
+          <div class="bg-obsidian border border-parchment/10 rounded-xl p-3">
+            <span class="text-[10px] text-parchment/50 block">MAX ELEVATION</span>
+            <span class="text-gold font-semibold">${item.altitude}</span>
+          </div>
+          <div class="bg-obsidian border border-parchment/10 rounded-xl p-3">
+            <span class="text-[10px] text-parchment/50 block">TRAIL DISTANCE</span>
+            <span class="text-parchment font-semibold">${item.distance} (${item.duration})</span>
+          </div>
+          <div class="bg-obsidian border border-parchment/10 rounded-xl p-3">
+            <span class="text-[10px] text-parchment/50 block">PICKUP HUBS</span>
+            <span class="text-olive font-semibold">${item.hubs.join(' & ')}</span>
+          </div>
+        </div>
+
+        <h4 class="font-mono text-xs uppercase tracking-wider text-gold mb-2.5">FIELD ITINERARY</h4>
+        <ul class="space-y-2.5 text-sm text-parchment/85 mb-6">
+          ${item.itinerary.map(step => `
+            <li class="flex items-start gap-2.5 bg-obsidian/70 border border-parchment/10 rounded-xl p-3">
+              <span class="text-gold font-mono text-xs mt-0.5">→</span>
+              <span>${step}</span>
+            </li>
+          `).join('')}
+        </ul>
+
+        <h4 class="font-mono text-xs uppercase tracking-wider text-gold mb-2">MANDATORY GEAR MANIFEST</h4>
+        <div class="flex flex-wrap gap-2 mb-6">
+          ${item.gear.map(g => `
+            <span class="font-mono text-[11px] px-3 py-1 rounded-full bg-olive/15 text-olive border border-olive/30">
+              ✓ ${g}
+            </span>
+          `).join('')}
+        </div>
+
+        <div class="pt-4 border-t border-parchment/10 flex items-center justify-between">
+          <div>
+            <span class="font-mono text-[10px] text-parchment/50 block">ALL-INCLUSIVE BATCH FEE</span>
+            <span class="font-serif text-3xl font-bold text-gold">${item.price}</span>
+            <span class="font-mono text-xs text-parchment/60">/ strider</span>
+          </div>
+          <button onclick="closeDossierModal(); openQuoteModal('${item.title}')" class="bg-gold hover:bg-gold-light text-obsidian font-semibold text-sm px-6 py-3 rounded-full transition-colors cursor-pointer">
+            Reserve Slot ↗
+          </button>
+        </div>
+      `;
+
+      const modal = document.getElementById('dossierModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDossierModal() {
+      const modal = document.getElementById('dossierModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    /* -------- 4. QUOTE CONFIGURATOR & MODAL -------- */
+    function selectQuoteFormat(label, range) {
+      document.getElementById('estFormatBadge').textContent = label.toUpperCase();
+      document.getElementById('estimatedPriceRange').textContent = range;
+
+      document.querySelectorAll('.format-pill').forEach(btn => {
+        const isMatch = btn.textContent.trim().toLowerCase().includes(label.split(' ')[0].toLowerCase());
+        btn.className = isMatch
+          ? 'format-pill px-3 py-2.5 rounded-xl border border-gold bg-gold/15 text-gold text-xs font-semibold text-center cursor-pointer transition-all'
+          : 'format-pill px-3 py-2.5 rounded-xl border border-parchment/15 bg-obsidian text-parchment/75 hover:border-gold/50 text-xs font-medium text-center cursor-pointer transition-all';
+      });
+    }
+
+    function updateGroupEstimate(size) {
+      if (size.includes('25+')) {
+        document.getElementById('estimatedPriceRange').textContent = '₹1,299 – ₹2,899';
+      }
+    }
+
+    function submitInlineQuote(e) {
+      e.preventDefault();
+      document.getElementById('inlineQuoteForm').classList.add('hidden');
+      document.getElementById('inlineQuoteSuccess').classList.remove('hidden');
+    }
+
+    function resetInlineQuote() {
+      document.getElementById('inlineQuoteForm').reset();
+      document.getElementById('inlineQuoteForm').classList.remove('hidden');
+      document.getElementById('inlineQuoteSuccess').classList.add('hidden');
+    }
+
+    function openQuoteModal(prefill = '') {
+      document.getElementById('modalQuoteFormWrap').classList.remove('hidden');
+      document.getElementById('modalQuoteSuccessWrap').classList.add('hidden');
+      if (prefill) {
+        document.getElementById('modalRouteInput').value = prefill;
+      }
+      const modal = document.getElementById('quoteModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQuoteModal() {
+      const modal = document.getElementById('quoteModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitModalQuote(e) {
+      e.preventDefault();
+      document.getElementById('modalQuoteFormWrap').classList.add('hidden');
+      document.getElementById('modalQuoteSuccessWrap').classList.remove('hidden');
+    }
+
+    function toggleMobileDrawer() {
+      document.getElementById('mobileDrawer').classList.toggle('hidden');
+    }
+
+    function subscribeDispatch(e) {
+      e.preventDefault();
+      document.getElementById('dispatchMsg').classList.remove('hidden');
+    }
+
+    window.addEventListener('click', (e) => {
+      if (e.target === document.getElementById('dossierModal')) closeDossierModal();
+      if (e.target === document.getElementById('quoteModal')) closeQuoteModal();
+    });
+
+    // Initialize Interactive Modules
+    renderTelemetryWidget();
+    renderExpeditionGrid();
+  </script>
+<script>(async function(){try{const r=await fetch('/api/site-content');if(r.ok){const data=await r.json();for(const [key,item] of Object.entries(data)){if(key.startsWith('text__')){const el=document.querySelector('[data-ts-text="'+key.slice(6)+'"]');if(el)el.textContent=item.value;}else if(key.startsWith('image__')){const el=document.querySelector('[data-ts-image="'+key.slice(7)+'"]');if(el){const attr=el.tagName==='SOURCE'?'srcset':'src';el.setAttribute(attr,item.value);}}}}const sr=await fetch('/api/site-settings');if(sr.ok){const st=await sr.json();if(st.logo_url){const a=document.querySelector('header a[href="#home"],a[aria-label="TerraStriders Home"]');if(a){const svgs=a.querySelectorAll('svg');if(svgs.length){const img=document.createElement('img');img.src=st.logo_url;img.alt='TerraStriders';img.style.cssText='max-height:68px;max-width:min(55vw,420px);width:auto;object-fit:contain';svgs[0].replaceWith(img);if(svgs[1])svgs[1].remove();}}}}}catch(e){console.warn('Website content overrides unavailable',e)}})();</script></body>
+</html>

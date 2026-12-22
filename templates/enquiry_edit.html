@@ -1,0 +1,4 @@
+{% extends 'admin_base.html' %}{% set title='Edit Customer Enquiry' %}{% block content %}
+<div class="panel p-4"><form method="post"><div class="row g-3">
+{% for key,label in [('name','Customer name'),('phone','Phone'),('hub','Pickup city / hub'),('group_size','Group size'),('preferred_date','Preferred date'),('expedition','Expedition of interest'),('source','Source')] %}<div class="col-md-6"><label class="form-label">{{ label }}</label><input class="form-control" name="{{ key }}" value="{{ enquiry[key] or '' }}" {% if key in ['name','phone'] %}required{% endif %}></div>{% endfor %}
+<div class="col-12"><label class="form-label">Message</label><textarea class="form-control" rows="5" name="message">{{ enquiry.message or '' }}</textarea></div></div><div class="d-flex gap-2 mt-4"><button class="btn btn-gold">Save changes</button><a class="btn btn-outline-light" href="{{ url_for('enquiries') }}">Cancel</a></div></form></div>{% endblock %}

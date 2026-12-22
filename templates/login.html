@@ -1,0 +1,21 @@
+{% extends 'admin_base.html' %}
+{% set title='Admin Login' %}
+{% block content %}
+<div class="row justify-content-center"><div class="col-lg-6"><div class="panel p-4 p-lg-5">
+  <h3 class="mb-2">Secure Admin Login</h3>
+  <p class="muted">Sign in to manage your TerraStriders website.</p>
+  <form method="post" action="{{ url_for('login') }}">
+    <label class="form-label">Admin username</label>
+    <input class="form-control mb-3" name="username" required autocomplete="username" value="{{ request.form.get('username','') }}">
+    <label class="form-label">Password</label>
+    <input class="form-control mb-3" type="password" name="password" required autocomplete="current-password">
+    {% if authenticator_enabled %}
+      <label class="form-label">Google Authenticator code</label>
+      <input class="form-control mb-4" name="otp" inputmode="numeric" pattern="[0-9 ]{6,8}" minlength="6" maxlength="8" placeholder="123456" autocomplete="one-time-code" required>
+    {% else %}
+      <p class="muted small mb-4">First sign-in: after your password is verified, you will be guided to scan a QR code and activate Google Authenticator.</p>
+    {% endif %}
+    <button class="btn btn-gold w-100" type="submit">{% if authenticator_enabled %}Verify &amp; Sign In{% else %}Continue to Authenticator Setup{% endif %}</button>
+  </form>
+</div></div></div>
+{% endblock %}
